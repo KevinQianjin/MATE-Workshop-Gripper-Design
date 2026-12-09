@@ -2,6 +2,15 @@
 
 [Project home](README.md) · [Documentation index](docs/README.md)
 
+## R3 assembly and closing repair — unreleased
+
+- Replace the closed opening-servo carrier with a registered, bolted side cover.
+- Add captive motor-ear nuts and an accessible screw approach from the motor side.
+- Replace both jaw tips with integral inward gripping faces and add a backup closing stop, preserving the pivot positions and link lengths.
+- Correct the M05/M06 M3 through-bores while retaining their working gear rims.
+- Add complete R3 CAD/STL delivery, reference fasteners, installation and contact checks, illustrated instructions and reproducible packaging.
+- Keep R2 output files as the traceable baseline; R3 files are in `output/r3/`.
+
 ## Arduino Uno R4 WiFi controller — 2026-11-20
 
 - Add D9 horizontal yaw and D10 gripper control using approximately 333 Hz hardware PWM.

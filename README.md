@@ -1,60 +1,52 @@
 # MATE Workshop Gripper Design
 
-A 3D-printable, two-degree-of-freedom gripper: **open/close + left/right yaw**. The current design is the **R2 matched-gear fit-check prototype**, provisionally using two GDW IPX896HV servos.
+A 3D-printable gripper with **opening/closing and horizontal yaw**. The current design is **R3**, which corrects jaw contact at the upper screw-hole areas and provides a side-loading opening-servo mount.
 
-[Models and print list](output/README.md) · [Assembly instructions](docs/assembly.md) · [Arduino control](firmware/README.md) · [PDF guide](output/assembly_and_print_guide.pdf) · [Hardware BOM](BOM.csv)
+[Current R3 models](output/r3/README.md) · [Assembly instructions](docs/r3_assembly.md) · [Illustrated guide](output/r3/R3_assembly_guide.pdf) · [Arduino control](firmware/README.md)
 
-![R2 two-axis gripper assembly](output/preview/assembly_open.png)
+![R3 two-axis gripper](output/r3/preview/assembly_open.png)
 
 ## Start here
 
 | What you need | File or guide |
 |---|---|
-| Inspect the complete mechanism in Fusion or SolidWorks | [Assembly STEP](output/IPX896HV_2DOF_assembly.step) |
-| Check servo, horn, and gear fit | [Fit-check parts](output/fit_checks/) and [trial procedure](docs/assembly.md#interface-fit-checks) |
-| Print the mechanism | [12 part types, 14 printed pieces](output/README.md#main-printed-parts) |
-| Control it with an Arduino Uno R4 WiFi | [Sketch, wiring, and calibration](firmware/README.md): D9 yaw, D10 open/close |
-| Modify the design | [8 modified/new part STEP files](output/step/) and [parameters](parameters.json) |
-| Review the gear improvement and checks | [Gear comparison](output/preview/gear_review_R2.pdf) and [validation index](docs/validation.md) |
-| Rebuild or package the project | [Build and delivery guide](docs/build.md) |
+| Inspect the corrected mechanism | [R3 complete assembly STEP](output/r3/IPX896HV_2DOF_R3_assembly.step) |
+| Print the parts | [13 part types, 15 pieces](output/r3/README.md#main-printed-parts) |
+| Install the opening motor | [Side-cover assembly sequence](docs/r3_assembly.md#opening-module-assembly) |
+| Upgrade existing R2 prints | [Replacement list](output/r3/README.md#upgrading-an-existing-r2-print) |
+| Prepare fasteners | [Baseline BOM](BOM.csv) and [R3 hardware changes](output/r3/BOM_R3.csv) |
+| Control the servos | [Uno R4 WiFi sketch](firmware/README.md): D9 yaw, D10 open/close |
+| Rebuild, check or package R3 | [R3 build guide](docs/r3_build.md) |
 
-1. Download the repository using GitHub **Code → Download ZIP** or `git clone`, then read the [assembly instructions](docs/assembly.md). Using the supplied STEP/STL files does not require Python.
-2. Print the F01–F04 interface coupons, followed by the F05 trial plate and two each of the B12 20T and 19T gears. Check their fit before printing the full mechanism.
-3. Use the [print list](output/README.md) and [BOM](BOM.csv) to prepare the complete assembly, then calibrate its usable endpoints without a payload.
+## R3 corrections
 
-## Current design
+- A removable, located side cover allows the servo, metal horn and drive to enter the carrier from the side.
+- Captive motor-mount nuts allow screw access from beside the motor body.
+- Revised jaw tips meet before the upper pivot bosses; the pivot positions and link lengths are retained.
+- A closing stop backs up the calibrated servo limit. M05/M06 through-bores now clear the specified M3 hardware.
 
-| Item | R2 specification |
-|---|---|
-| Degrees of freedom | Open/close + left/right yaw, 2 axes |
-| Main printed parts | 12 types, 14 pieces; print `PRINT_2` files twice |
-| Gear configuration | Module 0.75, 20° pressure angle, 20/19/19/20 teeth |
-| Replacement scope from R1 | M01, M02, M05, M06 ×2: 4 types, 5 pieces |
-| Estimated output reversal free play | Approximately 2.75°; R1 approximately 8.2–11.6° |
-| CAD checks | 23 STLs, 20 STEPs, 145 nominal gear-profile positions, and 20 bidirectional contact-limit poses |
+The [inspection report](docs/reviews/R2_mechanical_review.pdf) documents the original faults. New checks include installation paths, actual-size fastener envelopes and closing contact under both gear backlash limits. Results are in [R3 validation](output/r3/validation/r3_checks.json).
 
-**This is a CAD-checked fit-test prototype.** Servo mounting ears, the metal horn, printed fit, and load capacity still need physical verification. Backlash values come from rigid geometry and exclude printing error and servo backlash. Use the R2 palm and gears together. See the [assembly instructions](docs/assembly.md) and [validation scope](docs/validation.md).
+**Physical fit and load capacity remain unverified.** Both servos are provisionally GDW IPX896HV. Measure the actual motor, horn and fasteners, trial-fit the prints, and calibrate unloaded travel before use. CAD checks do not establish printed strength or a payload rating.
 
 ## Repository layout
 
 ```text
-docs/                   Assembly, build, and validation documentation
-firmware/               Uno R4 WiFi sketch, wiring guide, and controller tests
-output/                 R2 models, fit coupons, PDFs, and validation results
-scripts/                CAD generation, checking, rendering, and packaging
-reference/              R1 comparison baselines
-upstream/               Original GitHub project files and license
-BOM.csv                 Hardware procurement list
-parameters.json         Design dimensions and unverified assumptions
-CHANGELOG.md            Revision history
-source_manifest.json    Pinned upstream revision and file hashes
-DELIVERY_SHA256SUMS.txt  Delivery file checksums
+output/r3/              Current R3 assembly, printable parts, guide and checks
+output/                 Retained R2 baseline models and gear checks
+docs/                   R3 instructions and earlier design documentation
+firmware/               Uno R4 WiFi controller, wiring and calibration
+scripts/                R2 baseline and R3 repair build/check workflows
+reference/              R1 comparison data
+upstream/               Pinned original GitHub files and license
+parameters_r3.json      R3 support joint, gripping faces and stop settings
+parameters.json         Shared servo dimensions and R2 linkage/gear settings
 ```
 
-`dist/` contains generated delivery packages. `work/` contains local working files. Both are excluded from Git. See the [documentation index](docs/README.md) for more detail.
+Generated ZIPs are stored in the ignored `dist/` directory. Local scratch files are stored in the ignored `work/` directory. Use [R3 build instructions](docs/r3_build.md) for the current delivery; [R2 documentation](docs/assembly.md) is retained as baseline reference.
 
 ## Source and license
 
-Based on [vshreyas121-code/6-dof-robotic-arm](https://github.com/vshreyas121-code/6-dof-robotic-arm), pinned to `258d1893ba1b8b49e87baa79da462680fd53681b`. The original jaws, linkage interfaces, gear hubs, and base layout are retained where possible; R2 replaces the working gear rims.
+Based on [vshreyas121-code/6-dof-robotic-arm](https://github.com/vshreyas121-code/6-dof-robotic-arm), pinned to `258d1893ba1b8b49e87baa79da462680fd53681b`. The upstream MIT license and source hashes are retained.
 
-MIT licensed. See [LICENSE](LICENSE), [NOTICE.txt](NOTICE.txt), and the [upstream license](upstream/LICENSE). Revision details are in the [changelog](CHANGELOG.md).
+See [LICENSE](LICENSE), [NOTICE.txt](NOTICE.txt), [source manifest](source_manifest.json), and [changelog](CHANGELOG.md).

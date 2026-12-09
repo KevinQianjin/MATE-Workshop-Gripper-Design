@@ -1,5 +1,7 @@
 # Build and delivery
 
+**R2 baseline workflow. Build the current repair using [R3 build instructions](r3_build.md).**
+
 [Documentation index](README.md) · [Models and print list](../output/README.md)
 
 Run the following commands from the repository root. To use the supplied STEP/STL files, download [output/](../output/) directly.

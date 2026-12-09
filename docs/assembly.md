@@ -1,5 +1,7 @@
 # IPX896HV two-axis gripper — R2 matched-gear prototype
 
+**R2 baseline reference. Use the [R3 assembly instructions](r3_assembly.md) and [R3 models](../output/r3/README.md) for the corrected carrier and jaws.**
+
 [Project home](../README.md) · [Models and print list](../output/README.md) · [Build instructions](build.md)
 
 Paths shown as code are relative to the repository root. All dimensions are in millimetres unless stated otherwise.
