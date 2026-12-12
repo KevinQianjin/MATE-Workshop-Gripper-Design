@@ -13,11 +13,11 @@ ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'output'
 parts={p.stem.removeprefix('assembly_'):cq.Shape.importBrep(str(p)) for p in (OUT/'brep').glob('assembly_*.brep')}
 P=json.loads((ROOT/'parameters.json').read_text())
 
-def render(parts,filename,azimuth=45):
+def render(parts,filename,azimuth=45,subtitle='R2 matched-gear fit-check prototype  |  original gripper linkage retained',note='Servo and horn envelopes shown. Screws / washers omitted. Dimensions and load require physical verification.',legend='Blue: adapted original parts    Orange: drive interfaces / bridge    Green: original jaws',*,title='IPX896HV | open / close + yaw',elevation=25,colors=None):
     fig=plt.figure(figsize=(12,9),facecolor='#f4f6f8');ax=fig.add_subplot()
     ax.set_facecolor('#f4f6f8')
     light=np.array([-.2,.4,1]);light/=np.linalg.norm(light)
-    az=math.radians(azimuth);el=math.radians(25)
+    az=math.radians(azimuth);el=math.radians(elevation)
     view=np.array([math.cos(az)*math.cos(el),math.sin(az)*math.cos(el),math.sin(el)])
     all_v=[];all_tri=[];all_colors=[]
     for name,s in parts.items():
@@ -26,11 +26,12 @@ def render(parts,filename,azimuth=45):
         shade=.45+.55*np.maximum(normals@light,0)
         color=np.array([.56,.62,.68])
         if name in ['base','base_wall','waist']:color=np.array([.28,.37,.46])
-        if name in ['drive_gear','yaw_coupler','bridge']:color=np.array([.98,.59,.16])
+        if name in ['drive_gear','yaw_coupler','bridge','palm_side_cover']:color=np.array([.98,.59,.16])
         if name=='palm':color=np.array([.13,.58,.68])
         if 'claw' in name:color=np.array([.25,.66,.44])
         if name.startswith('REF_'):color=np.array([.24,.26,.29])
         if 'metal_horn' in name:color=np.array([.74,.76,.80])
+        if colors and name in colors:color=np.array(colors[name])
         all_tri.append(tri);all_colors.append(np.clip(shade[:,None]*color,0,1))
     # A pixel depth buffer avoids painter-order artifacts from long CAD triangles.
     tri=np.concatenate(all_tri);colors=np.concatenate(all_colors)
@@ -56,10 +57,10 @@ def render(parts,filename,azimuth=45):
         mask=(w0>=-1e-8)&(w1>=-1e-8)&(w2>=-1e-8)&(z>zbuf)
         zbuf[mask]=z[mask];pixels[y0:y1+1,x0:x1+1][mask]=color
     ax.imshow(pixels);ax.set_axis_off()
-    fig.suptitle('IPX896HV | open / close + yaw',x=.07,y=.95,ha='left',fontsize=23,fontweight='bold',color='#183347')
-    fig.text(.07,.90,'R2 matched-gear fit-check prototype  |  original gripper linkage retained',fontsize=13,color='#536777')
-    fig.text(.07,.06,'Blue: adapted original parts    Orange: drive interfaces / bridge    Green: original jaws',fontsize=11,color='#536777')
-    fig.text(.07,.035,'Servo and horn envelopes shown. Screws / washers omitted. Dimensions and load require physical verification.',fontsize=10,color='#536777')
+    fig.suptitle(title,x=.07,y=.95,ha='left',fontsize=23,fontweight='bold',color='#183347')
+    fig.text(.07,.90,subtitle,fontsize=13,color='#536777')
+    fig.text(.07,.06,legend,fontsize=11,color='#536777')
+    fig.text(.07,.035,note,fontsize=10,color='#536777')
     fig.subplots_adjust(left=0,right=1,bottom=.07,top=.88)
     fig.savefig(OUT/'preview'/filename,dpi=170);plt.close(fig)
 

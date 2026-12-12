@@ -1,6 +1,6 @@
 # Arduino Uno R4 WiFi gripper control
 
-[Project home](../README.md) · [Assembly instructions](../docs/assembly.md) · [Open the sketch](GripperControl/GripperControl.ino)
+[Project home](../README.md) · [Assembly instructions](../docs/r4_assembly.md) · [Open the sketch](GripperControl/GripperControl.ino)
 
 The sketch controls two GDW IPX896HV servos through the Arduino Serial Monitor:
 
@@ -29,7 +29,7 @@ Do not power either servo through the Arduino 5V/3.3V pins or USB. Keep servo su
 2. Open [GripperControl/GripperControl.ino](GripperControl/GripperControl.ino) and upload it. Leave the servo horns disconnected from the mechanism for the first centering test.
 3. Open Serial Monitor at **115200 baud** with **Newline** or **Both NL & CR** selected. The controller starts with no command pulses; it does not sweep automatically.
 4. Power the servos and send `ARM`. Both receive their configured start pulse, initially **1500 us**. The first movement can be immediate because the Arduino cannot read the actual shaft positions.
-5. Remove servo power before fitting the centered horns. Follow the [assembly procedure](../docs/assembly.md#assembly-order), then calibrate the unloaded mechanism as described below.
+5. Remove servo power before fitting the centered horns. Follow the [assembly procedure](../docs/r4_assembly.md), then calibrate the unloaded mechanism as described below.
 
 Once centered and checked, send one command per line:
 

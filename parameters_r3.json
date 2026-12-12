@@ -1,0 +1,34 @@
+{
+  "revision": "R3-assembly-and-closing-fixes",
+  "baseline_commit": "317ee25394c4d8ddb97921828a953f3fc88e0f14",
+  "units": "mm",
+  "support": {
+    "split_gap": 0.0,
+    "tie_bolt_z_offsets": [-13.0, 18.5],
+    "tie_bolt_y": 10.527,
+    "tie_bolt_clearance_diameter": 3.4,
+    "tie_screw_length": 30.0,
+    "nut_center_x_offset": 8.5,
+    "nut_slot_width": 5.9,
+    "nut_slot_thickness": 2.8,
+    "locator_diameter": 6.0,
+    "locator_length": 3.0,
+    "locator_radial_clearance": 0.2
+  },
+  "closing": {
+    "jaw_reference_opening_deg": 2.0,
+    "gripping_face_z_range": [-106.0, -91.0],
+    "gripping_face_y_range": [10.727, 18.227],
+    "hard_stop_opening_deg": 0.5,
+    "stop_z_range": [-33.0, -29.0],
+    "display_opening_deg": 4.0,
+    "maximum_opening_deg": 36.0,
+    "note": "Relative mechanism angles, not servo commands. Calibrate the actual servo before use; never drive continuously against the stop."
+  },
+  "gear_through_bore_diameter": 3.2,
+  "unverified_inputs": [
+    "Actual servo case, mounting ears, connector, metal horn and center screw dimensions",
+    "Printer compensation for sliding fits and nut slots",
+    "Printed strength, gripping force, durability and payload"
+  ]
+}

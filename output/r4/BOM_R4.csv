@@ -1,0 +1,24 @@
+Item,Quantity,Specification,Location and use
+Servo,2,GDW IPX896HV reference,Check both cases and ear heights before assembly
+Metal horn,2,Compatible 25T spline and up to 24 mm OD,Reference 2 mm disc and 7 mm overall height with opposed M3 holes at 9 mm radius
+Horn retaining screw,2,Use the matching supplied center screw,Confirm thread length and access through 6.5 mm passages
+M3 low button head,8,M3 x 6 with heads up to 5.7 mm diameter and 1.7 mm high,Four modeled per horn at radius 9 mm
+M3 socket head,8,M3 x 12,Four opening servo ears and four N01 to M04 screws
+M3 socket head,13,M3 x 16,Four yaw ears + two M09 wall screws + three M05/M06 fixed pivots + four jaw joints
+M3 socket head,2,M3 x 20,Only the two fixed U03 pivots
+M3 socket head,2,M3 x 30,Two N03 side cover tie bolts
+M3 plain nut,16,5.5 mm across flats and 2.4 mm high,Four opening servo ears + four yaw ears + four N01 to M04 + two N03 + two M09
+M3 locking nut,9,5.5 mm across flats and 4 mm high,Three captive gear pivots + two fixed U03 pivots + four jaw joints
+M3 flat washer,35,3.2 mm bore and 0.5 mm thick with OD up to 7 mm,Use 6 to 6.8 mm OD for the two recessed U03 lower washers
+Thin spacer,4,3.2 mm bore and 5 mm OD x 0.3 mm,Two fixed U03 pivots and two gear-to-jaw joints
+Thick spacer,2,3.2 mm bore and 5 mm OD x 1.9 mm,Two U03-to-jaw joints
+M2.5 socket head,4,M2.5 x 14 with heads up to 4.5 mm diameter and 2.5 mm high,M01 to N02 from gear side
+M2.5 plain nut,4,5 mm across flats and 2 mm high,Rear of N02
+M2.5 front washer,4,6 mm OD x 0.5 mm thick,Under the heads against M01
+M2.5 rear washer,4,6 mm OD x 0.4 mm thick,Between N02 and each nut
+M5 socket head,4,M5 x 25 with heads up to 8.5 mm diameter and 5 mm high,N02 to M04 before attaching palm
+M5 plain nut,4,8 mm across flats and 4 mm high,Inside M04
+M5 small washer,4,9 mm OD x 1 mm thick,Inside M04 under nuts
+Platform fastener,4,Choose hardware for 5.4 mm mounting holes,Length depends on the mounting surface
+External servo supply,1,Regulated 4.8 to 8.4 V with sufficient transient current,Follow the wiring guide and share ground with the controller
+Controller,1,Arduino Uno R4 WiFi,D9 yaw and D10 open/close

@@ -1,0 +1,685 @@
+{
+  "revision": "R4",
+  "threshold_mm3": 0.01,
+  "scope": "Nominal rigid solids. Sampled translations and angles. Hardware uses unthreaded envelopes. The lead is a routing gauge. Printer error, cable stiffness, vendor center screws, loads and wear require bench checks.",
+  "meshes": {
+    "M03_base_IPX896HV": {
+      "triangles": 10164,
+      "signed_volume_mm3": 182857.86445
+    },
+    "M09_cable_wall": {
+      "triangles": 4668,
+      "signed_volume_mm3": 37876.36801
+    },
+    "N02_gripper_to_waist_bridge": {
+      "triangles": 16808,
+      "signed_volume_mm3": 23105.2036
+    },
+    "M07_left_jaw_clearance": {
+      "triangles": 2774,
+      "signed_volume_mm3": 2580.92432
+    },
+    "M08_right_jaw_clearance": {
+      "triangles": 2778,
+      "signed_volume_mm3": 2580.73587
+    },
+    "M02_drive_gear_horn_adapter": {
+      "triangles": 36026,
+      "signed_volume_mm3": 3604.51867
+    },
+    "M06_small_gear_involute_PRINT_2": {
+      "triangles": 25156,
+      "signed_volume_mm3": 533.96908
+    },
+    "U03_linkage_PRINT_2": {
+      "triangles": 1752,
+      "signed_volume_mm3": 549.24224
+    },
+    "M01_palm_IPX896HV": {
+      "triangles": 28566,
+      "signed_volume_mm3": 27300.28701
+    },
+    "N03_palm_side_cover": {
+      "triangles": 8804,
+      "signed_volume_mm3": 9447.96211
+    },
+    "M05_right_gear_involute": {
+      "triangles": 25768,
+      "signed_volume_mm3": 903.43957
+    },
+    "M04_original_waist_horn_interface": {
+      "triangles": 5500,
+      "signed_volume_mm3": 88826.8672
+    },
+    "N01_yaw_horn_coupler": {
+      "triangles": 6918,
+      "signed_volume_mm3": 5179.6142
+    }
+  },
+  "hardware": {
+    "left_lead_to_wall_mm": 3.5,
+    "right_lead_to_wall_mm": 3.5,
+    "left_idler_tip_to_flange_axial_mm": 2.0269,
+    "idler_left_thread_beyond_nut_mm": 0.5731,
+    "idler_right_thread_beyond_nut_mm": 0.5731,
+    "right_gear_thread_beyond_nut_mm": 1.5731
+  },
+  "paths": {
+    "M03 top nut slots": {
+      "samples": 8,
+      "collisions": []
+    },
+    "yaw servo through open front": {
+      "samples": 41,
+      "collisions": []
+    },
+    "yaw ear nut and washer 2": {
+      "samples": 9,
+      "collisions": []
+    },
+    "yaw ear nut and washer 4": {
+      "samples": 9,
+      "collisions": []
+    },
+    "yaw ear nut and washer 1": {
+      "samples": 9,
+      "collisions": []
+    },
+    "yaw ear nut and washer 3": {
+      "samples": 9,
+      "collisions": []
+    },
+    "yaw ear screws": {
+      "samples": 7,
+      "collisions": []
+    },
+    "yaw lead left": {
+      "samples": 1,
+      "collisions": []
+    },
+    "close M09 over left lead": {
+      "samples": 36,
+      "collisions": []
+    },
+    "yaw lead right": {
+      "samples": 1,
+      "collisions": []
+    },
+    "close M09 over right lead": {
+      "samples": 36,
+      "collisions": []
+    },
+    "wall screws and washers": {
+      "samples": 9,
+      "collisions": []
+    },
+    "wall drivers": {
+      "samples": 1,
+      "collisions": []
+    },
+    "preassembled yaw rotor onto bare shaft": {
+      "samples": 9,
+      "collisions": []
+    },
+    "center screw driver through waist": {
+      "samples": 1,
+      "collisions": []
+    },
+    "bridge seats on waist": {
+      "samples": 14,
+      "collisions": []
+    },
+    "M5 bolts before palm": {
+      "samples": 10,
+      "collisions": []
+    },
+    "M5 drivers before palm": {
+      "samples": 1,
+      "collisions": []
+    },
+    "preload both cover nuts": {
+      "samples": 10,
+      "collisions": []
+    },
+    "insert locknut idler_left": {
+      "samples": 29,
+      "collisions": []
+    },
+    "insert locknut idler_right": {
+      "samples": 29,
+      "collisions": []
+    },
+    "insert locknut right_gear": {
+      "samples": 29,
+      "collisions": []
+    },
+    "ear nut 1": {
+      "samples": 27,
+      "collisions": []
+    },
+    "ear nut 2": {
+      "samples": 27,
+      "collisions": []
+    },
+    "ear nut 3": {
+      "samples": 27,
+      "collisions": []
+    },
+    "ear nut 4": {
+      "samples": 27,
+      "collisions": []
+    },
+    "opening motor with horn and drive": {
+      "samples": 50,
+      "collisions": []
+    },
+    "N03 side cover": {
+      "samples": 50,
+      "collisions": []
+    },
+    "cover bolts and washers": {
+      "samples": 8,
+      "collisions": []
+    },
+    "opening servo screws from motor side": {
+      "samples": 6,
+      "collisions": []
+    },
+    "vertical drop right_gear": {
+      "samples": 23,
+      "collisions": []
+    },
+    "vertical drop idler_left": {
+      "samples": 23,
+      "collisions": []
+    },
+    "vertical drop idler_right": {
+      "samples": 23,
+      "collisions": []
+    },
+    "top down pivot idler_left": {
+      "samples": 8,
+      "collisions": []
+    },
+    "pivot driver idler_left": {
+      "samples": 1,
+      "collisions": []
+    },
+    "top down pivot idler_right": {
+      "samples": 8,
+      "collisions": []
+    },
+    "pivot driver idler_right": {
+      "samples": 1,
+      "collisions": []
+    },
+    "top down pivot right_gear": {
+      "samples": 8,
+      "collisions": []
+    },
+    "pivot driver right_gear": {
+      "samples": 1,
+      "collisions": []
+    },
+    "module onto N02": {
+      "samples": 10,
+      "collisions": []
+    },
+    "four M2.5 through-bolts": {
+      "samples": 12,
+      "collisions": []
+    },
+    "four straight M2.5 drivers": {
+      "samples": 1,
+      "collisions": []
+    },
+    "jaws from below": {
+      "samples": 10,
+      "collisions": []
+    },
+    "passive links from above": {
+      "samples": 10,
+      "collisions": []
+    },
+    "four jaw screws from above": {
+      "samples": 8,
+      "collisions": []
+    },
+    "passive link fixed screws": {
+      "samples": 8,
+      "collisions": []
+    }
+  },
+  "motion": [
+    {
+      "direction": "ideal",
+      "degrees": 2,
+      "link_error_mm": 1.0658141036401503e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 4,
+      "link_error_mm": 1.7763568394002505e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 8,
+      "link_error_mm": 2.4868995751603507e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 12,
+      "link_error_mm": 3.552713678800501e-15,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 16,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 20,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 24,
+      "link_error_mm": 1.0658141036401503e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 28,
+      "link_error_mm": 1.0658141036401503e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 32,
+      "link_error_mm": 2.842170943040401e-14,
+      "collisions": []
+    },
+    {
+      "direction": "ideal",
+      "degrees": 36,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 3,
+      "link_error_mm": 2.4868995751603507e-14,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 4,
+      "link_error_mm": 1.7763568394002505e-14,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 8,
+      "link_error_mm": 0.0,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 12,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 16,
+      "link_error_mm": 1.7763568394002505e-14,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 20,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 24,
+      "link_error_mm": 1.0658141036401503e-14,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 28,
+      "link_error_mm": 3.552713678800501e-15,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 32,
+      "link_error_mm": 3.552713678800501e-15,
+      "collisions": []
+    },
+    {
+      "direction": "opening",
+      "degrees": 36,
+      "link_error_mm": 3.552713678800501e-15,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 1.5,
+      "link_error_mm": 3.552713678800501e-15,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 4,
+      "link_error_mm": 1.7763568394002505e-14,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 8,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 12,
+      "link_error_mm": 3.552713678800501e-15,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 16,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 20,
+      "link_error_mm": 2.1316282072803006e-14,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 24,
+      "link_error_mm": 3.552713678800501e-15,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 28,
+      "link_error_mm": 1.7763568394002505e-14,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 32,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    },
+    {
+      "direction": "closing",
+      "degrees": 36,
+      "link_error_mm": 1.4210854715202004e-14,
+      "collisions": []
+    }
+  ],
+  "yaw": [
+    {
+      "degrees": -45,
+      "collisions": []
+    },
+    {
+      "degrees": -40,
+      "collisions": []
+    },
+    {
+      "degrees": -35,
+      "collisions": []
+    },
+    {
+      "degrees": -30,
+      "collisions": []
+    },
+    {
+      "degrees": -25,
+      "collisions": []
+    },
+    {
+      "degrees": -20,
+      "collisions": []
+    },
+    {
+      "degrees": -15,
+      "collisions": []
+    },
+    {
+      "degrees": -10,
+      "collisions": []
+    },
+    {
+      "degrees": -5,
+      "collisions": []
+    },
+    {
+      "degrees": 0,
+      "collisions": []
+    },
+    {
+      "degrees": 5,
+      "collisions": []
+    },
+    {
+      "degrees": 10,
+      "collisions": []
+    },
+    {
+      "degrees": 15,
+      "collisions": []
+    },
+    {
+      "degrees": 20,
+      "collisions": []
+    },
+    {
+      "degrees": 25,
+      "collisions": []
+    },
+    {
+      "degrees": 30,
+      "collisions": []
+    },
+    {
+      "degrees": 35,
+      "collisions": []
+    },
+    {
+      "degrees": 40,
+      "collisions": []
+    },
+    {
+      "degrees": 45,
+      "collisions": []
+    }
+  ],
+  "failures": [],
+  "exchange": {
+    "part_steps": 13,
+    "assembly_solids": 146,
+    "printed_pieces": 15,
+    "reference_solids": 131
+  },
+  "static_collisions": [],
+  "closing": {
+    "ideal": {
+      "bracket_deg": [
+        1.5,
+        2
+      ],
+      "original_jaw_clearance_mm": 5.010636736395614
+    },
+    "opening": {
+      "bracket_deg": [
+        2.5,
+        3
+      ],
+      "original_jaw_clearance_mm": 5.255050631395935
+    },
+    "closing": {
+      "bracket_deg": [
+        1,
+        1.5
+      ],
+      "original_jaw_clearance_mm": 5.337960709713306
+    }
+  },
+  "stop_mm3": {
+    "0": 0.814229990069661,
+    "0.5": 0.0,
+    "1": 0.0
+  },
+  "validated_inputs_sha256": {
+    "parameters.json": "77aa517b06abc31bc109a0c9297f1ddc5bacba153befc12ebd0a74e41d4a1fe6",
+    "parameters_r3.json": "549a3a3b8008704a9998b0fc144796525ba47c32aa6e99baad7667e145c1e76b",
+    "parameters_r4.json": "2ca5dee73ecf53757fdcb45fcaf0340f1a350bb4d2f39dc67e6bf2f32b916cc6",
+    "scripts/r3.py": "9ece53e71e8fdfeffed5c162bb556b081034917e9c285f2e7384e03afdda12ff",
+    "scripts/motion.py": "2ce44e3ecff8a60a50d282bae62014080597bed55c0cdf934023bca7a15c99f4",
+    "scripts/r4.py": "91ea14ba5ed033234658b6ddebb42a27dd4e1f9ad4bec76b75fc06dac8355bdd",
+    "scripts/build_r4.py": "2bf25cc541e1b0c45b336ae86905d5849c6c118c7325dbcb9b2ea336a4eb8a09",
+    "upstream/cad/step/assembled-gripper.step": "cfaf646fd5e9577a1e2b60742aea8a26370e14f5069365f32678e43eda1c8c53",
+    "output/validation/datums.json": "cd9e7f26f7d6d8213e8149d2fa25ad2c2dd3bb95244c2bd0d0d3f8a778d25ae0",
+    "output/validation/gear_engagement.json": "edde44f21c538801fd77f410432b4297a76dde1a53756f226467fcff386c8393",
+    "output/brep/M02_drive_gear_horn_adapter.brep": "2eb73f4e40c87e82e326a7f4ddec9808ebe5e5943cfe405b18d51343b40f8471",
+    "output/r3/validation/build.json": "0bccd97a6b2f1b76daa392f137e8b1c15817de84ee357a71e71ad8b3a0cbd5c2",
+    "output/r3/brep/M01_palm_IPX896HV.brep": "5f3d9bef19265a1c6303edc679c0c35ebe8390dee47c26043bcd8de12e2cfa79",
+    "output/r3/brep/M02_drive_gear_horn_adapter.brep": "2eb73f4e40c87e82e326a7f4ddec9808ebe5e5943cfe405b18d51343b40f8471",
+    "output/r3/brep/M03_base_IPX896HV.brep": "ff4b54b873323f4e576b5a023023d60f2efdbc7dca86fccb41d528cd9d0b4742",
+    "output/r3/brep/M04_original_waist_horn_interface.brep": "679f0c233792ce0ae3c839280cb83eb70c1d77232bfed29950eff6c5b481cb1b",
+    "output/r3/brep/M05_right_gear_involute.brep": "f15e73737ac660bdeab07260c2fb08124836ae4e1d15396283097cb45d0d5c4b",
+    "output/r3/brep/M06_small_gear_involute_PRINT_2.brep": "8789f80577f9ce25ad03d80f0b85cdcd8075308e9181c2abd30fb530837b9b5f",
+    "output/r3/brep/M07_left_jaw_clearance.brep": "4055155a5496f6b64cf96a1589ba5990895d9421a6ae0371ccd52d3ba0e13fab",
+    "output/r3/brep/M08_right_jaw_clearance.brep": "61c533b6c083c4be4c6b3cad1565c68de8a7bc51eb0cd538aaa2bb52380bd442",
+    "output/r3/brep/N01_yaw_horn_coupler.brep": "120993b73bcc1c2ae8b5ae032a8a2e79242686ea4c293c08ccb4ffefcb38e7a7",
+    "output/r3/brep/N02_gripper_to_waist_bridge.brep": "38d73fee0193e2689e408c08bc8fd5a58d81ad592767b2df10e2c55f00cc58f6",
+    "output/r3/brep/N03_palm_side_cover.brep": "9afd1b794e17fe627a9b96b7da4141c728295829f503f2da11b78a8d90e805e4",
+    "output/r3/brep/assembly_REF_cover_nut_1.brep": "f8debecc2e7b4856082121e800e2e8161c1cf956aee9645bfcbc5d285b1a0f1e",
+    "output/r3/brep/assembly_REF_cover_nut_2.brep": "8cd798a49a09957ebe5a8475d7a6a5abc1f0e174573e73d5d10cb066e21b517e",
+    "output/r3/brep/assembly_REF_cover_screw_1.brep": "86d5ecfb77e247d824b08aaa940c6b86fb0f4490130ecdac96c6c452d93a347b",
+    "output/r3/brep/assembly_REF_cover_screw_2.brep": "588828e97f2670b4ea0be4ed86429f88a5026843b3a79948d573605d1c22c958",
+    "output/r3/brep/assembly_REF_cover_washer_1.brep": "26e06cf3c8702f618e03e59e594f2bfdacdfcc4eeedb4b472392a29fd31678d7",
+    "output/r3/brep/assembly_REF_cover_washer_2.brep": "9c248ba6d605febda7a3e209d92b6e5c1fccb348efb55b8c41a12b9e59a0e9ae",
+    "output/r3/brep/assembly_REF_gripper_metal_horn.brep": "77f344dcd11c199b878e73fda3572c8dca995f11dbb16dba0000d30b4c5f370a",
+    "output/r3/brep/assembly_REF_gripper_servo.brep": "4eb65bc8748333f6d8eea76402d120cd19d3fd1230da8e19e3f1cd621eda8645",
+    "output/r3/brep/assembly_REF_jaw_locknut_left_gear.brep": "e6129ad9a3f21dd1714f70fb1f524b210734156eb7e6f1523733c3faa48b94b0",
+    "output/r3/brep/assembly_REF_jaw_locknut_left_link.brep": "144b2bfe77a544afb4c1eaa705ff0d81be83aef7ccf5fd75f5da0057b816e352",
+    "output/r3/brep/assembly_REF_jaw_locknut_right_gear.brep": "25ca041a6ec9c82a199c283c76d354eed4e2ad487de15a04955fa31623ed4986",
+    "output/r3/brep/assembly_REF_jaw_locknut_right_link.brep": "288cabba4b0888536fad742256c2dcfd214d240be700f5c3419508a1f4957831",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_left_gear.brep": "bda06e2f5e8374bed58f1bb1ee0da2f508e1b1437365d0b27bffcd1c5ff14be2",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_left_link.brep": "b2fca4c6c1bfb764adda0aebcbbf97f3fc9e997d3cb528c70b1fd20ac4b35aae",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_right_gear.brep": "678600ab9a02251a0106176294ad2b789cc3a334971c2bcfc73b377184aaeb78",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_right_link.brep": "d5a6d082557339ecd4b8a6cd8137d1539960d1c4d123d7fb4f3e3e448bf58112",
+    "output/r3/brep/assembly_REF_jaw_screw_left_gear.brep": "d99465428d0e2652d6a423d1cb8acf9ed2c4d726247f6eea0f146475512aee28",
+    "output/r3/brep/assembly_REF_jaw_screw_left_link.brep": "b6088d950e194f17e951cafa8bab16e0354efbe0f1e1dfcee4d211893348e62a",
+    "output/r3/brep/assembly_REF_jaw_screw_right_gear.brep": "73a060af60419bf473438a1928dced8e6af8a65a28cfe0d875f23de71d809449",
+    "output/r3/brep/assembly_REF_jaw_screw_right_link.brep": "7d16a87373556057a565e2cfe5ea3a1eb709c2b1e828f8f3dbd6885115c977c2",
+    "output/r3/brep/assembly_REF_jaw_spacer_left_gear.brep": "fc6be9c34e4c7a1749c371ea778a5eeeb8300a287f89199782298282c34f4f89",
+    "output/r3/brep/assembly_REF_jaw_spacer_left_link.brep": "1a444aaaedf3cc0986922e54bb85fc31f93f95dfe0bef97eedadf61bd7402d06",
+    "output/r3/brep/assembly_REF_jaw_spacer_right_gear.brep": "f8224df3fd92b9a511bc8c855b64ff1008db6811c6005a0031029e396dcfac23",
+    "output/r3/brep/assembly_REF_jaw_spacer_right_link.brep": "4704134f3bcfcde02c1b6d85a3f8f5a4b34c33bc112b9db0931d7d5560390fb9",
+    "output/r3/brep/assembly_REF_jaw_top_washer_left_gear.brep": "14318f870022727bf41fd0d7767fb1eef0995e6ebc2cc8c18c8dd1bdc06ac46d",
+    "output/r3/brep/assembly_REF_jaw_top_washer_left_link.brep": "8fdec521007931fb9dd10a73baad24a4e5586b6d2bd7c9bcb6e6e4c59dcbe0fb",
+    "output/r3/brep/assembly_REF_jaw_top_washer_right_gear.brep": "1ad16e752308de8ed7b4f085e48fba92172ce54569e9effba811d220b0074c95",
+    "output/r3/brep/assembly_REF_jaw_top_washer_right_link.brep": "eccc94f108cceeff55fb24fed94d5ff4bb01b2fbcf61b04bcc3ce73fe1cd5c20",
+    "output/r3/brep/assembly_REF_servo_ear_nut_1.brep": "86a26cff15435525b77e33ff91f31a9300ce2f04f35618d3af93a74721d50525",
+    "output/r3/brep/assembly_REF_servo_ear_nut_2.brep": "7ef7b71b3a1d587293f54834646f11ed795a6c540ff39029e15eda20fc6a1d0d",
+    "output/r3/brep/assembly_REF_servo_ear_nut_3.brep": "55c21765674a3b522a46e72121f75a4d679707784c9e96e8437ccc898e8a1582",
+    "output/r3/brep/assembly_REF_servo_ear_nut_4.brep": "19e4ddda2fc4d861e2dee0057c962a081f007464f782f5eb0cfefd71f56c2afc",
+    "output/r3/brep/assembly_REF_servo_ear_screw_1.brep": "2e716f27851bd251e9ddd061fef755421fe3edb150357798bc9f480104d39bab",
+    "output/r3/brep/assembly_REF_servo_ear_screw_2.brep": "e9b1465cf94bfc5c91727ac83d413f32b54724871e2499133f245bbcf3448eb0",
+    "output/r3/brep/assembly_REF_servo_ear_screw_3.brep": "4cfbd12385502c4879b9675a44ac29e4c2c62a4b95e182912717c462648c0a26",
+    "output/r3/brep/assembly_REF_servo_ear_screw_4.brep": "7dd5ae174b99cd11c54db501aaef9eb42d49fa2ba5ddcd546f608455dd914124",
+    "output/r3/brep/assembly_REF_servo_ear_washer_1.brep": "6c07bfbf0f7481b1f36b26728da1829ea3b6354dddb8d89e37fff472bea04668",
+    "output/r3/brep/assembly_REF_servo_ear_washer_2.brep": "1f5d89e7b42d1850df06a843e41f50318510b137914fb54b026918c403cbea6e",
+    "output/r3/brep/assembly_REF_servo_ear_washer_3.brep": "2384fb05114b9f2139714fce8674269521d7074635447e5d91000d641f59ad62",
+    "output/r3/brep/assembly_REF_servo_ear_washer_4.brep": "6f4bbd81dc954acfb6bc8d7d185e061f8c4f19b9545953153ea4e963f89ac768",
+    "output/r3/brep/assembly_REF_yaw_metal_horn.brep": "fac4e18172cad830b952d71a4cc4d85a5d8610fbecc06c5b2094b4349ae819a6",
+    "output/r3/brep/assembly_REF_yaw_servo.brep": "1b68c544e070df6f10c32dfc47bf582cd863031f78014f32776db8d36980108c",
+    "output/r3/brep/assembly_base.brep": "5b68f21e93d2b3d9f136704b43278d857966cddcd9db36c8535b346c99803629",
+    "output/r3/brep/assembly_base_wall.brep": "97da209fc6c9267ad78183121ba8c93fba38d65f63ed0209af6bd4bb44094e7b",
+    "output/r3/brep/assembly_bridge.brep": "e9fb49d0e93b6f5cdcb8e56b08b988be71503b2bbd5366c2dc4ec371b139f4c0",
+    "output/r3/brep/assembly_claw_left.brep": "6c5820fccd1614d56179231bf2884a471a4bfa8f5f9a8473062eb4667d590ee5",
+    "output/r3/brep/assembly_claw_right.brep": "635b15fed404f3577908a598ae5b621d51b1a005c8b0480b7d1a3e1a493c87c4",
+    "output/r3/brep/assembly_drive_gear.brep": "ad25b91b582d14c77d8c5147e783a68b3a37dd6f394d33d0100147478fe295ca",
+    "output/r3/brep/assembly_idler_left.brep": "84b13a5dd1af15b81d80c62fcae26d4fbc49cc02ae022c78c03e84159ea1d44a",
+    "output/r3/brep/assembly_idler_right.brep": "37de5bee3994e18ca165ec2859c073c7897aaaa40921a940a47e581bb4dd0eff",
+    "output/r3/brep/assembly_link_left.brep": "bc17a3dae0c7337fb8f844db738e434d19536d72795e92f76f1b8959ce6149cf",
+    "output/r3/brep/assembly_link_right.brep": "c78f256d4e2776f5198da5c0d94dbcca0f096e9193b96b5fe87e0e3aa546daf8",
+    "output/r3/brep/assembly_palm.brep": "00b79d0fda1c89acd53d3d07544751901abc0f467c2e67d8cc74bb56f6b6a1cf",
+    "output/r3/brep/assembly_palm_side_cover.brep": "6cb1e863df47fef42fb3fb5438d2bde621fac3be1c35c01787293d41e80301cf",
+    "output/r3/brep/assembly_right_gear.brep": "169b30a74a5dac5ca3aa50a9ee5193c3e6642b6ce1e1c4a59e4d8f613e87a2a7",
+    "output/r3/brep/assembly_waist.brep": "a6d0f06cbec3d1e8fbad7da1d1fe0c61ba7e17cad0acd60b4f1af11d9bd7cecd",
+    "output/r3/brep/assembly_yaw_coupler.brep": "78e9ab8adfefe3ec23c7376761889251e8093c2df929e5883359b19d0b1434a1",
+    "output/r3/stl/M01_palm_IPX896HV.stl": "ed0c9e07f6024bf039590d3e879d9f3aa191b8421abf9ddabf3da5fd9c6af6d8",
+    "output/r3/stl/M02_drive_gear_horn_adapter.stl": "8f90e0dd13c46a8e584264fd227fada3d72cb94c5cfd4bb9db6d52733919501b",
+    "output/r3/stl/M03_base_IPX896HV.stl": "20b345cc039e045bc24a652404af01e113d76b97df4f51e9dd957313fe565b26",
+    "output/r3/stl/M04_original_waist_horn_interface.stl": "cbf39101f510bdc58c6e926ab07a828f425bfa65487393e9060088613023d9d0",
+    "output/r3/stl/M05_right_gear_involute.stl": "cc015d7ea1647ed571160d05ca4eca1f803c55a028894aedf84fc24a73dd8dee",
+    "output/r3/stl/M06_small_gear_involute_PRINT_2.stl": "e59911792b6998e8794c378e4adecb3ac7f3ad3dcea657a9b8fec0038984c05b",
+    "output/r3/stl/M07_left_jaw_clearance.stl": "2d534aea94e3759310a5718af09e87cab0f859339e2eb335a31d26f6bbaae6be",
+    "output/r3/stl/M08_right_jaw_clearance.stl": "e19e5e18a7d72eb8fe67a3583a7613b803b08b1e429ecf60a0a5115bc88b8c4d",
+    "output/r3/stl/N01_yaw_horn_coupler.stl": "5d16e4121cc62fefdf0a65f3061fe9c4b2d4e6f12115d4416317eb42b39c6a87",
+    "output/r3/stl/N02_gripper_to_waist_bridge.stl": "42000b939f03695b9fd16ac26c2621fcc543cdee06fb7b9eac70fd0be0aa95d8",
+    "output/r3/stl/N03_palm_side_cover.stl": "cc20da3361b43e9057a751313c73fb8796d79c15c06bb46bd6eb9ff93e569ee0",
+    "output/r3/stl/U03_linkage_PRINT_2.stl": "d98dba6e787edfac98f1489eaa072353f576b820d20bcd1f592aa618c2bb2249",
+    "output/r3/stl/U06_base_wall.stl": "a0c48740bdfe9fdd4a247cc32e56c87386208e4e1c18643fd4419a540edf3219",
+    "output/r3/step/M01_palm_IPX896HV.step": "2ea01084a60e7c852b99ab63fe122f7aaf6525ad4f9123e0c0a6c8b20443bf36",
+    "output/r3/step/M02_drive_gear_horn_adapter.step": "49b72e680d7963be4d25184134c1ffcee633c48d0aa5ffa3e0092b2c667bf51f",
+    "output/r3/step/M03_base_IPX896HV.step": "1627b28feca4c971daa9712086820629a1bc5240e136e94fa553698d62f6e765",
+    "output/r3/step/M04_original_waist_horn_interface.step": "3a7256173b0b5d02c1e0fbc0d76641f7bacae18e395fef8a32e3218a97266660",
+    "output/r3/step/M05_right_gear_involute.step": "77679b3a511bc51f2bdb7379e68145e3c6b0635722c1fb79faa1773125911583",
+    "output/r3/step/M06_small_gear_involute_PRINT_2.step": "a0773c0e843d481c3b6f764c6fdf8a8741ed306f4e4de2cfe4d7e4c07e954e18",
+    "output/r3/step/M07_left_jaw_clearance.step": "c8bc49745603c2b61af616d579c56df2e443ced26550e00bbb3a8216a0eebecc",
+    "output/r3/step/M08_right_jaw_clearance.step": "05e4779bcbaa702132fbab97398a76099b1b34925d3bf94fe1a801cad23e8f09",
+    "output/r3/step/N01_yaw_horn_coupler.step": "c9bc92bfc906e49d4a8bb9211e429ab19b95a561a899024862a71bc071f6703b",
+    "output/r3/step/N02_gripper_to_waist_bridge.step": "3efa82464373fabde126575eff7cb7c2fedc496cd9f16210223522e69cfffb70",
+    "output/r3/step/N03_palm_side_cover.step": "a73c00c2bb13fc24ddddd1692d9663f78f08b72f6b365c293a30dceab946547c",
+    "output/r4/IPX896HV_2DOF_R4_assembly.step": "57e970a798fa702530f181f986f57dd846fbb8d9d1f91b9bb69f065f861cd90d",
+    "output/r4/step/M01_palm_IPX896HV.step": "0a1b2f33a3a7d70238cb18d62e99e5e5ab39cd96c39cba66d55f0a202a1fbf7a",
+    "output/r4/step/M02_drive_gear_horn_adapter.step": "7deee4e0e2a6895689165a59a7ac9dc9b7e9c58558e140fa4062f5edd27ad1f0",
+    "output/r4/step/M03_base_IPX896HV.step": "b630cadf37d87a69ff4722b1c8045a28f5dca0c3cdfef65022ed10207b804a45",
+    "output/r4/step/M04_original_waist_horn_interface.step": "74861987753cf7acbecd6b46e684242cb51d370360feca13a1449e6261f3c247",
+    "output/r4/step/M05_right_gear_involute.step": "ee843d3991ce62a968e46912fd7388f8694828d32346c5595506194b63306ab0",
+    "output/r4/step/M06_small_gear_involute_PRINT_2.step": "804247c0742fdd8e11c2ce239c763be4adbcbfdbd10a9d422f3ce523c2e60d0c",
+    "output/r4/step/M07_left_jaw_clearance.step": "899c864651c6fd5f4c96a1901ee7caefc16d4084ea16775c39e27f9318a67067",
+    "output/r4/step/M08_right_jaw_clearance.step": "3852e15af1d2b48b07e8df29c33c2914068127db20124d9e48a68a97fb797819",
+    "output/r4/step/M09_cable_wall.step": "11a8c8793877d9660d4898d300a59ee21759abaf200a6d82eebef4b545d76f89",
+    "output/r4/step/N01_yaw_horn_coupler.step": "ed10f85b265fc87a4536cb7ef69736de8f9565e5d2b71e558c59ff5dc1b5e22a",
+    "output/r4/step/N02_gripper_to_waist_bridge.step": "bde00d246ec3ae7d5678151c9f25b0567c09cd3602df0ae76691d50acbfc5580",
+    "output/r4/step/N03_palm_side_cover.step": "3be8cbb21b56ccacae27383a4fd837506c2033b50cd4ad6df9fe5f49d6dccd4a",
+    "output/r4/step/U03_linkage_PRINT_2.step": "03923d52ec9826244a8fbea4ea93ae7496a07eb8459c8aab8bab38f73835f9f5",
+    "output/r4/stl/M01_palm_IPX896HV.stl": "846381f2eb8306f5810fb3cc14138caf77579dac354257ffa366412da9f03a17",
+    "output/r4/stl/M02_drive_gear_horn_adapter.stl": "8f90e0dd13c46a8e584264fd227fada3d72cb94c5cfd4bb9db6d52733919501b",
+    "output/r4/stl/M03_base_IPX896HV.stl": "d674def2f1021083f69d80837b1396ae535ef0075ed6b00d68eb3c533321fbce",
+    "output/r4/stl/M04_original_waist_horn_interface.stl": "cbf39101f510bdc58c6e926ab07a828f425bfa65487393e9060088613023d9d0",
+    "output/r4/stl/M05_right_gear_involute.stl": "cc015d7ea1647ed571160d05ca4eca1f803c55a028894aedf84fc24a73dd8dee",
+    "output/r4/stl/M06_small_gear_involute_PRINT_2.stl": "e59911792b6998e8794c378e4adecb3ac7f3ad3dcea657a9b8fec0038984c05b",
+    "output/r4/stl/M07_left_jaw_clearance.stl": "2d534aea94e3759310a5718af09e87cab0f859339e2eb335a31d26f6bbaae6be",
+    "output/r4/stl/M08_right_jaw_clearance.stl": "e19e5e18a7d72eb8fe67a3583a7613b803b08b1e429ecf60a0a5115bc88b8c4d",
+    "output/r4/stl/M09_cable_wall.stl": "c07c0c05785a724b5ce2d97ea774a3eebf50845544b5285aefaa0b74e1a8847d",
+    "output/r4/stl/N01_yaw_horn_coupler.stl": "5d16e4121cc62fefdf0a65f3061fe9c4b2d4e6f12115d4416317eb42b39c6a87",
+    "output/r4/stl/N02_gripper_to_waist_bridge.stl": "030edcf54757b346b9f30b05edba6cd1191e76db067cc3a9d7b4d8d0de65550a",
+    "output/r4/stl/N03_palm_side_cover.stl": "cc20da3361b43e9057a751313c73fb8796d79c15c06bb46bd6eb9ff93e569ee0",
+    "output/r4/stl/U03_linkage_PRINT_2.stl": "d98dba6e787edfac98f1489eaa072353f576b820d20bcd1f592aa618c2bb2249",
+    "output/r4/validation/build.json": "060d0efb77f4c208344b172c5460a6b0f501ee9e72a70b091bc76422e173967a",
+    "scripts/validate_r4.py": "c959f38f72c2041d0d3295a4e196c5e87d9425bc264d98ed862bcc633c2aafcf"
+  },
+  "passed": true
+}

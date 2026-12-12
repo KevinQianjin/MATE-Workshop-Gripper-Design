@@ -1,0 +1,11 @@
+Item,Quantity,Specification,Change from baseline BOM,Purpose
+Cover tie screw,2,M3 x 30 socket head; head OD 5.5 mm and height 3 mm,Add,Removable N03 side cover
+Cover plain nut,2,M3; 5.5 mm across flats; approximately 2.4 mm thick,Add,Captive cover nut slots
+Cover washer,2,M3; approximately 0.5 mm thick; OD up to 7 mm,Add,Cover screw bearing faces
+Opening-servo screw,4,M3 x 12 with M3 washers and plain nuts,Retain baseline quantity; reverse screw approach,Captive ear nuts and screws entering from motor side
+Jaw pivot screw,4,M3 x 16; prefer a suitable smooth shank,Use instead of two M3 x 16 plus two M3 x 20 at jaw joints,Four jaw connections
+Jaw locking nut,4,M3; 5.5 mm across flats; model height 4 mm,Retain baseline quantity,Maintain free pivot rotation
+Jaw washer,8,M3; approximately 0.5 mm thick; OD up to 7 mm,Included in baseline washer stock,One above and one below each jaw joint
+Passive-link jaw spacer,2,1.9 mm thick; model OD 5 mm and bore 3.2 mm,Retain baseline spacer function,Axial separation at passive links
+Gear-link jaw spacer,2,0.3 mm thick; model OD 5 mm and bore 3.2 mm,Retain baseline spacer function,Axial separation at gear links
+Other base and yaw hardware,1 set,See root BOM.csv,Retain,Unchanged base and yaw assembly

@@ -1,0 +1,33 @@
+{
+  "revision": "R4",
+  "baseline": "292c1e41dd65fad3f114bcdd4cd3538218900ee4",
+  "units": "mm, assembly frame",
+  "palm_mount": {
+    "x": [-12, 12],
+    "z": [138.7, 145.5],
+    "face_y": 34.95,
+    "clearance_diameter": 2.9,
+    "screw_length": 14
+  },
+  "fixed_gears": {
+    "nut_seat_z": 120.6,
+    "pocket_across_flats": 5.9,
+    "pivot_screw_length": 16,
+    "locknut_height": 4,
+    "pivot_bore": 3.05
+  },
+  "base_wall": {
+    "x": [-51.2, 28.2],
+    "z": 43.05,
+    "hole_diameter": 3.6,
+    "head_recess_diameter": 8.0,
+    "head_recess_depth": 3.7,
+    "nut_center_y": -5.35,
+    "nut_slot_width": 5.9,
+    "nut_slot_depth": 2.8,
+    "cable_exit_x": [-38.25, 17.1],
+    "cable_exit_width": 12,
+    "cable_arch_center_z": 23,
+    "test_lead_diameter": 5
+  }
+}
