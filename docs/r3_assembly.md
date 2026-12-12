@@ -1,5 +1,7 @@
 # R3 assembly: opening motor access and jaw clearance
 
+**R3 baseline. Use the [R4 assembly guide](r4_assembly.md) for the current hardware and installation order.**
+
 [Project home](../README.md) · [R3 models](../output/r3/README.md) · [Arduino control](../firmware/README.md)
 
 R3 addresses the two reported mechanical faults: the jaws contacting each other's upper screw-hole areas before the fingers meet, and the opening motor/drive assembly having no usable insertion path through the closed R2 carrier.

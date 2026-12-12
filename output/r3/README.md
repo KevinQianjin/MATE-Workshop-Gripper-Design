@@ -2,7 +2,9 @@
 
 [Project home](../../README.md) · [Assembly instructions](../../docs/r3_assembly.md) · [Build and validation](../../docs/r3_build.md)
 
-**Use this folder for the corrected design.** R3 fixes the opening-servo installation path and makes the gripping faces meet before the upper jaw screw-hole areas. It is a CAD-checked prototype requiring physical fit and unloaded testing.
+**R3 is retained as a baseline. Use the [R4 print inventory](../r4/README.md) and [R4 assembly guide](../../docs/r4_assembly.md) for the corrected mounting and cable access.**
+
+R3 fixes the opening-servo installation path and makes the gripping faces meet before the upper jaw screw-hole areas. It is a CAD-checked prototype requiring physical fit and unloaded testing.
 
 - [Complete assembly STEP](IPX896HV_2DOF_R3_assembly.step), including reference cover, servo-ear and jaw fasteners.
 - [Individual STL files](stl/) and [individual STEP files](step/).

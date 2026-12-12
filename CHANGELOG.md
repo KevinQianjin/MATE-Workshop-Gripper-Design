@@ -2,7 +2,16 @@
 
 [Project home](README.md) · [Documentation index](docs/README.md)
 
-## R3 assembly and closing repair — unreleased
+## R4 assembly clearance and cable access — unreleased
+
+- Open all four palm-to-bridge fastener paths and move the screw seats above the idlers.
+- Relieve the palm for vertical gear insertion and capture three M3 locking nuts below the pivots. Use M3 × 16 screws to clear the drive flange.
+- Clear the servo entry, remove the obstructing bridge collars and replace the pinned U06 wall with M09, two bolts and two open cable exits.
+- Retain nine R3 print files unchanged. Reprint M01, N02, M03 and M09 for an R3 upgrade.
+- Add a complete hardware list, illustrated assembly guide, STEP assembly with reference hardware and checks of installation, opening and yaw.
+- Keep the R3 inspection as historical evidence. Use the R4 hardware list and assembly order for the final design.
+
+## R3 assembly and closing repair — baseline
 
 - Replace the closed opening-servo carrier with a registered, bolted side cover.
 - Add captive motor-ear nuts and an accessible screw approach from the motor side.

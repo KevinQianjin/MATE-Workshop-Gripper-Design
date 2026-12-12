@@ -1,6 +1,6 @@
 # R2 models and print list
 
-**R2 baseline files. Use [R3 models and print list](r3/README.md) for the corrected mechanism.**
+**R2 baseline files. Use [R4 models and print list](r4/README.md) for the corrected mechanism.**
 
 [Project home](../README.md) · [Assembly instructions](../docs/assembly.md) · [Hardware BOM](../BOM.csv)
 

@@ -1,6 +1,6 @@
 # Build and delivery
 
-**R2 baseline workflow. Build the current repair using [R3 build instructions](r3_build.md).**
+**R2 baseline workflow. Build the current repair using [R4 build instructions](r4_build.md).**
 
 [Documentation index](README.md) · [Models and print list](../output/README.md)
 

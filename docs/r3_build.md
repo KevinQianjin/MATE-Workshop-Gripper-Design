@@ -1,5 +1,7 @@
 # Build, check and package R3
 
+**R3 baseline. Follow the [R4 build instructions](r4_build.md) for the current project and delivery checksums.**
+
 [Documentation index](README.md) · [R3 assembly](r3_assembly.md) · [R3 models](../output/r3/README.md)
 
 Use the Python dependencies in [requirements.txt](../requirements.txt). Run commands from the repository root:
