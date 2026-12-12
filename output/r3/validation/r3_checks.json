@@ -1,0 +1,815 @@
+{
+  "revision": "R3-assembly-and-closing-fixes",
+  "scope": "Rigid reference geometry; nominal purchased hardware. Sampled paths and motion, no load, tolerance stack, cable sweep or physical fit validation.",
+  "baseline_hashes_verified": 29,
+  "exchange": {
+    "step/M01_palm_IPX896HV.step": {
+      "valid_solids": 1
+    },
+    "step/M02_drive_gear_horn_adapter.step": {
+      "valid_solids": 1
+    },
+    "step/M03_base_IPX896HV.step": {
+      "valid_solids": 1
+    },
+    "step/M04_original_waist_horn_interface.step": {
+      "valid_solids": 1
+    },
+    "step/M05_right_gear_involute.step": {
+      "valid_solids": 1
+    },
+    "step/M06_small_gear_involute_PRINT_2.step": {
+      "valid_solids": 1
+    },
+    "step/M07_left_jaw_clearance.step": {
+      "valid_solids": 1
+    },
+    "step/M08_right_jaw_clearance.step": {
+      "valid_solids": 1
+    },
+    "step/N01_yaw_horn_coupler.step": {
+      "valid_solids": 1
+    },
+    "step/N02_gripper_to_waist_bridge.step": {
+      "valid_solids": 1
+    },
+    "step/N03_palm_side_cover.step": {
+      "valid_solids": 1
+    },
+    "IPX896HV_2DOF_R3_assembly.step": {
+      "valid_solids": 57
+    },
+    "stl/M01_palm_IPX896HV.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 28546,
+      "volume_mm3": 27748.241536530313
+    },
+    "stl/M02_drive_gear_horn_adapter.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 36026,
+      "volume_mm3": 3604.518674621237
+    },
+    "stl/M03_base_IPX896HV.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 5148,
+      "volume_mm3": 183358.73513193606
+    },
+    "stl/M04_original_waist_horn_interface.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 5500,
+      "volume_mm3": 88826.86720288797
+    },
+    "stl/M05_right_gear_involute.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 25768,
+      "volume_mm3": 903.4395676274809
+    },
+    "stl/M06_small_gear_involute_PRINT_2.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 25156,
+      "volume_mm3": 533.9690753990542
+    },
+    "stl/M07_left_jaw_clearance.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 2774,
+      "volume_mm3": 2580.9243210803925
+    },
+    "stl/M08_right_jaw_clearance.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 2778,
+      "volume_mm3": 2580.7358736901533
+    },
+    "stl/N01_yaw_horn_coupler.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 6918,
+      "volume_mm3": 5179.614196800789
+    },
+    "stl/N02_gripper_to_waist_bridge.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 10056,
+      "volume_mm3": 23231.09509920255
+    },
+    "stl/N03_palm_side_cover.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 8804,
+      "volume_mm3": 9447.96210899218
+    },
+    "stl/U03_linkage_PRINT_2.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 1752,
+      "volume_mm3": 549.2422422436556
+    },
+    "stl/U06_base_wall.stl": {
+      "closed_oriented_manifold": true,
+      "triangles": 1456,
+      "volume_mm3": 43768.140619135615
+    }
+  },
+  "static_intersections": [],
+  "installation": [
+    {
+      "translation_x_mm": -60,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -45,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -30,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -20,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -15,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -10,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -5,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -3,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -2,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": -1,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    },
+    {
+      "translation_x_mm": 0,
+      "pack_into_main_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0
+      },
+      "cover_closure_mm3": {
+        "drive": 0.0,
+        "servo": 0.0,
+        "horn": 0.0,
+        "main": 0.0
+      }
+    }
+  ],
+  "fastener_access": [
+    {
+      "joint": 1,
+      "max_nut_insertion_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    },
+    {
+      "joint": 2,
+      "max_nut_insertion_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    },
+    {
+      "servo_ear": 1,
+      "max_nut_insertion_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    },
+    {
+      "servo_ear": 2,
+      "max_nut_insertion_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    },
+    {
+      "servo_ear": 3,
+      "max_nut_insertion_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    },
+    {
+      "servo_ear": 4,
+      "max_nut_insertion_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    }
+  ],
+  "closing": {
+    "ideal": {
+      "pad_contact_bracket_deg": [
+        1.5,
+        2.0
+      ],
+      "minimum_original_boss_clearance_in_bracket_mm": 5.010636736395614,
+      "samples": [
+        {
+          "opening_deg": 0.5,
+          "jaw_overlap_mm3": 161.21926514984477,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 3.9156631365770678
+        },
+        {
+          "opening_deg": 1.0,
+          "jaw_overlap_mm3": 109.25344382803317,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 4.4590692991932
+        },
+        {
+          "opening_deg": 1.5,
+          "jaw_overlap_mm3": 55.478862388448725,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 5.010636736395614
+        },
+        {
+          "opening_deg": 2.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 5.569655894310242
+        },
+        {
+          "opening_deg": 2.5,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 0.4826112620059795,
+          "original_boss_clearance_mm": 6.135491668449796
+        },
+        {
+          "opening_deg": 3.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 0.9771643741126097,
+          "original_boss_clearance_mm": 6.707572900195893
+        },
+        {
+          "opening_deg": 3.5,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 1.4827201891352424,
+          "original_boss_clearance_mm": 7.285383644792353
+        },
+        {
+          "opening_deg": 4.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 1.9984303754750188,
+          "original_boss_clearance_mm": 7.86851971993199
+        }
+      ]
+    },
+    "opening": {
+      "pad_contact_bracket_deg": [
+        2.5,
+        3.0
+      ],
+      "minimum_original_boss_clearance_in_bracket_mm": 5.255050631395935,
+      "samples": [
+        {
+          "opening_deg": 0.5,
+          "jaw_overlap_mm3": 252.99346418490012,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 3.057079364243782
+        },
+        {
+          "opening_deg": 1.0,
+          "jaw_overlap_mm3": 202.65279013891404,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 3.5943561188969064
+        },
+        {
+          "opening_deg": 1.5,
+          "jaw_overlap_mm3": 150.41575121300946,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 4.140190067060172
+        },
+        {
+          "opening_deg": 2.0,
+          "jaw_overlap_mm3": 96.37007291037304,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 4.6940211128979135
+        },
+        {
+          "opening_deg": 2.5,
+          "jaw_overlap_mm3": 40.5769291103843,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 5.255050631395935
+        },
+        {
+          "opening_deg": 3.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 0.10789869790371653,
+          "original_boss_clearance_mm": 5.822999066364797
+        },
+        {
+          "opening_deg": 3.5,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 0.6062483080482641,
+          "original_boss_clearance_mm": 6.396982135837877
+        },
+        {
+          "opening_deg": 4.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 1.1149437279797796,
+          "original_boss_clearance_mm": 6.976161432910333
+        }
+      ]
+    },
+    "closing": {
+      "pad_contact_bracket_deg": [
+        1.0,
+        1.5
+      ],
+      "minimum_original_boss_clearance_in_bracket_mm": 5.337960709713306,
+      "samples": [
+        {
+          "opening_deg": 0.5,
+          "jaw_overlap_mm3": 65.88777112658116,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 4.789766486034258
+        },
+        {
+          "opening_deg": 1.0,
+          "jaw_overlap_mm3": 12.621974650833032,
+          "jaw_gap_mm": 0.0,
+          "original_boss_clearance_mm": 5.337960709713306
+        },
+        {
+          "opening_deg": 1.5,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 0.35654935337245597,
+          "original_boss_clearance_mm": 5.8939413742312565
+        },
+        {
+          "opening_deg": 2.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 0.8745609278543465,
+          "original_boss_clearance_mm": 6.456966686404115
+        },
+        {
+          "opening_deg": 2.5,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 1.3640127552597305,
+          "original_boss_clearance_mm": 7.026460920745309
+        },
+        {
+          "opening_deg": 3.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 1.8648237396558898,
+          "original_boss_clearance_mm": 7.601855286918555
+        },
+        {
+          "opening_deg": 3.5,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 2.3761154277641876,
+          "original_boss_clearance_mm": 8.182670959172608
+        },
+        {
+          "opening_deg": 4.0,
+          "jaw_overlap_mm3": 0.0,
+          "jaw_gap_mm": 2.8970777690164664,
+          "original_boss_clearance_mm": 8.768533327982457
+        }
+      ]
+    }
+  },
+  "motion": [
+    {
+      "direction": "ideal",
+      "opening_deg": 2.0,
+      "intersections": [],
+      "linkage_error_mm": 1.0658141036401503e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 4.0,
+      "intersections": [],
+      "linkage_error_mm": 1.7763568394002505e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 8.0,
+      "intersections": [],
+      "linkage_error_mm": 2.4868995751603507e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 12.0,
+      "intersections": [],
+      "linkage_error_mm": 3.552713678800501e-15
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 16.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 20.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 24.0,
+      "intersections": [],
+      "linkage_error_mm": 1.0658141036401503e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 28.0,
+      "intersections": [],
+      "linkage_error_mm": 1.0658141036401503e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 32.0,
+      "intersections": [],
+      "linkage_error_mm": 2.842170943040401e-14
+    },
+    {
+      "direction": "ideal",
+      "opening_deg": 36.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 3.0,
+      "intersections": [],
+      "linkage_error_mm": 2.4868995751603507e-14
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 4.0,
+      "intersections": [],
+      "linkage_error_mm": 1.7763568394002505e-14
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 8.0,
+      "intersections": [],
+      "linkage_error_mm": 0.0
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 12.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 16.0,
+      "intersections": [],
+      "linkage_error_mm": 1.7763568394002505e-14
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 20.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 24.0,
+      "intersections": [],
+      "linkage_error_mm": 1.0658141036401503e-14
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 28.0,
+      "intersections": [],
+      "linkage_error_mm": 3.552713678800501e-15
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 32.0,
+      "intersections": [],
+      "linkage_error_mm": 3.552713678800501e-15
+    },
+    {
+      "direction": "opening",
+      "opening_deg": 36.0,
+      "intersections": [],
+      "linkage_error_mm": 3.552713678800501e-15
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 1.5,
+      "intersections": [],
+      "linkage_error_mm": 3.552713678800501e-15
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 4.0,
+      "intersections": [],
+      "linkage_error_mm": 1.7763568394002505e-14
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 8.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 12.0,
+      "intersections": [],
+      "linkage_error_mm": 3.552713678800501e-15
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 16.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 20.0,
+      "intersections": [],
+      "linkage_error_mm": 2.1316282072803006e-14
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 24.0,
+      "intersections": [],
+      "linkage_error_mm": 3.552713678800501e-15
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 28.0,
+      "intersections": [],
+      "linkage_error_mm": 1.7763568394002505e-14
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 32.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "direction": "closing",
+      "opening_deg": 36.0,
+      "intersections": [],
+      "linkage_error_mm": 1.4210854715202004e-14
+    }
+  ],
+  "yaw": [
+    {
+      "degrees": -45,
+      "intersections": []
+    },
+    {
+      "degrees": 0,
+      "intersections": []
+    },
+    {
+      "degrees": 45,
+      "intersections": []
+    }
+  ],
+  "gear_changes": {
+    "M05_right_gear_involute": {
+      "outside_bore_difference_mm3": 0.0,
+      "through_bore_mm": 3.2
+    },
+    "M06_small_gear_involute_PRINT_2": {
+      "outside_bore_difference_mm3": 0.0,
+      "through_bore_mm": 3.2
+    }
+  },
+  "hard_stop": {
+    "0.0": 0.8142299900921298,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "4.0": 0.0,
+    "36.0": 0.0
+  },
+  "passed": true,
+  "failures": [],
+  "validated_inputs_sha256": {
+    "parameters.json": "77aa517b06abc31bc109a0c9297f1ddc5bacba153befc12ebd0a74e41d4a1fe6",
+    "output/validation/gear_engagement.json": "edde44f21c538801fd77f410432b4297a76dde1a53756f226467fcff386c8393",
+    "output/validation/datums.json": "cd9e7f26f7d6d8213e8149d2fa25ad2c2dd3bb95244c2bd0d0d3f8a778d25ae0",
+    "output/brep/M01_palm_IPX896HV.brep": "4ae83432caf0caf6b918a46dd971495c24a62ef9c8755e2a24f165ee86dfc135",
+    "output/brep/M02_drive_gear_horn_adapter.brep": "2eb73f4e40c87e82e326a7f4ddec9808ebe5e5943cfe405b18d51343b40f8471",
+    "output/brep/M03_base_IPX896HV.brep": "ff4b54b873323f4e576b5a023023d60f2efdbc7dca86fccb41d528cd9d0b4742",
+    "output/brep/M04_original_waist_horn_interface.brep": "679f0c233792ce0ae3c839280cb83eb70c1d77232bfed29950eff6c5b481cb1b",
+    "output/brep/M05_right_gear_involute.brep": "f46d7a8173d1ff5e9aa70f7f288315ff723eaf5351832f4c4dcf95c0e30c257f",
+    "output/brep/M06_small_gear_involute_PRINT_2.brep": "6f4d9059cc9a1a14623151cfee755c53d348b81cebf4e967e0ee57699b38e490",
+    "output/brep/N01_yaw_horn_coupler.brep": "120993b73bcc1c2ae8b5ae032a8a2e79242686ea4c293c08ccb4ffefcb38e7a7",
+    "output/brep/N02_gripper_to_waist_bridge.brep": "38d73fee0193e2689e408c08bc8fd5a58d81ad592767b2df10e2c55f00cc58f6",
+    "output/brep/assembly_REF_gripper_metal_horn.brep": "55991ae153a75d6fdfd0db522bcaf00c427f7cf30a15ff3a24984166325b3835",
+    "output/brep/assembly_REF_gripper_servo.brep": "c80419e9ae8724ab289f239d4150f1887ea1bcdfc233cb3373fe2c226f1463ae",
+    "output/brep/assembly_REF_yaw_metal_horn.brep": "8635fd27976d708be0c811ef6418463fa0aa5cda3a4127ddbd7708e2d7fe446d",
+    "output/brep/assembly_REF_yaw_servo.brep": "be3d5fee467f71c7e6a97c739d3630339e070d8092e7c3a11503c2e0311687ab",
+    "output/brep/assembly_base.brep": "ff4b54b873323f4e576b5a023023d60f2efdbc7dca86fccb41d528cd9d0b4742",
+    "output/brep/assembly_base_wall.brep": "95fa9daf9f4d8331b4bfe716a22edf12e86b5164b9ec695fb366f3ac4597953d",
+    "output/brep/assembly_bridge.brep": "38d73fee0193e2689e408c08bc8fd5a58d81ad592767b2df10e2c55f00cc58f6",
+    "output/brep/assembly_claw_left.brep": "f7b669cda463fb25686c56004ae2d8f88a2813863389e9312feb461678661a9a",
+    "output/brep/assembly_claw_right.brep": "cdfa0f5672a239fa8df4425ef2ea7c690cd6dd768338a28aa09f38e940941ab8",
+    "output/brep/assembly_drive_gear.brep": "82ceee79b04842b7cb9a5d49c6d204828a0a665c0162e148e4cc49ad2cda3673",
+    "output/brep/assembly_idler_left.brep": "04f142b1dc074a53377efb99d56014806a27dab18614d1e8004ff075023bc6a6",
+    "output/brep/assembly_idler_right.brep": "8b9f37610ec8be3f21937ced1b03a7afb9b08cbfbddf4d7c1bc43dddab33fc13",
+    "output/brep/assembly_link_left.brep": "7bd8d904485eff0a55eee6fef0b3d60af5140e52b905af6cf96a1a777f5295d5",
+    "output/brep/assembly_link_right.brep": "473cae1d5e058c807cb66f8fa17885263d983e6ef7f09d3d17ba98582aafb817",
+    "output/brep/assembly_palm.brep": "834591221e062d9849dda692bed09244ebcf30fb892d8a71dd2885f0fb241d73",
+    "output/brep/assembly_right_gear.brep": "f384302213df9e13e7d03d05b868b8003d44232c3d99010fe78912a8e0f873df",
+    "output/brep/assembly_waist.brep": "679f0c233792ce0ae3c839280cb83eb70c1d77232bfed29950eff6c5b481cb1b",
+    "output/brep/assembly_yaw_coupler.brep": "120993b73bcc1c2ae8b5ae032a8a2e79242686ea4c293c08ccb4ffefcb38e7a7",
+    "parameters_r3.json": "549a3a3b8008704a9998b0fc144796525ba47c32aa6e99baad7667e145c1e76b",
+    "scripts/r3.py": "9ece53e71e8fdfeffed5c162bb556b081034917e9c285f2e7384e03afdda12ff",
+    "scripts/motion.py": "2ce44e3ecff8a60a50d282bae62014080597bed55c0cdf934023bca7a15c99f4",
+    "scripts/validate_r3.py": "8acfd25151924d9f758c670f645416f8701653871a3f2110083d313b7ed9bb4a",
+    "upstream/cad/step/assembled-gripper.step": "cfaf646fd5e9577a1e2b60742aea8a26370e14f5069365f32678e43eda1c8c53",
+    "output/r3/validation/build.json": "0bccd97a6b2f1b76daa392f137e8b1c15817de84ee357a71e71ad8b3a0cbd5c2",
+    "output/r3/IPX896HV_2DOF_R3_assembly.step": "0d177aeaaf9234ef41e18d76ec73133b4c26a6c79dfd2287a8119e5d5bded2d0",
+    "output/r3/brep/M01_palm_IPX896HV.brep": "5f3d9bef19265a1c6303edc679c0c35ebe8390dee47c26043bcd8de12e2cfa79",
+    "output/r3/brep/M02_drive_gear_horn_adapter.brep": "2eb73f4e40c87e82e326a7f4ddec9808ebe5e5943cfe405b18d51343b40f8471",
+    "output/r3/brep/M03_base_IPX896HV.brep": "ff4b54b873323f4e576b5a023023d60f2efdbc7dca86fccb41d528cd9d0b4742",
+    "output/r3/brep/M04_original_waist_horn_interface.brep": "679f0c233792ce0ae3c839280cb83eb70c1d77232bfed29950eff6c5b481cb1b",
+    "output/r3/brep/M05_right_gear_involute.brep": "f15e73737ac660bdeab07260c2fb08124836ae4e1d15396283097cb45d0d5c4b",
+    "output/r3/brep/M06_small_gear_involute_PRINT_2.brep": "8789f80577f9ce25ad03d80f0b85cdcd8075308e9181c2abd30fb530837b9b5f",
+    "output/r3/brep/M07_left_jaw_clearance.brep": "4055155a5496f6b64cf96a1589ba5990895d9421a6ae0371ccd52d3ba0e13fab",
+    "output/r3/brep/M08_right_jaw_clearance.brep": "61c533b6c083c4be4c6b3cad1565c68de8a7bc51eb0cd538aaa2bb52380bd442",
+    "output/r3/brep/N01_yaw_horn_coupler.brep": "120993b73bcc1c2ae8b5ae032a8a2e79242686ea4c293c08ccb4ffefcb38e7a7",
+    "output/r3/brep/N02_gripper_to_waist_bridge.brep": "38d73fee0193e2689e408c08bc8fd5a58d81ad592767b2df10e2c55f00cc58f6",
+    "output/r3/brep/N03_palm_side_cover.brep": "9afd1b794e17fe627a9b96b7da4141c728295829f503f2da11b78a8d90e805e4",
+    "output/r3/brep/assembly_REF_cover_nut_1.brep": "f8debecc2e7b4856082121e800e2e8161c1cf956aee9645bfcbc5d285b1a0f1e",
+    "output/r3/brep/assembly_REF_cover_nut_2.brep": "8cd798a49a09957ebe5a8475d7a6a5abc1f0e174573e73d5d10cb066e21b517e",
+    "output/r3/brep/assembly_REF_cover_screw_1.brep": "86d5ecfb77e247d824b08aaa940c6b86fb0f4490130ecdac96c6c452d93a347b",
+    "output/r3/brep/assembly_REF_cover_screw_2.brep": "588828e97f2670b4ea0be4ed86429f88a5026843b3a79948d573605d1c22c958",
+    "output/r3/brep/assembly_REF_cover_washer_1.brep": "26e06cf3c8702f618e03e59e594f2bfdacdfcc4eeedb4b472392a29fd31678d7",
+    "output/r3/brep/assembly_REF_cover_washer_2.brep": "9c248ba6d605febda7a3e209d92b6e5c1fccb348efb55b8c41a12b9e59a0e9ae",
+    "output/r3/brep/assembly_REF_gripper_metal_horn.brep": "77f344dcd11c199b878e73fda3572c8dca995f11dbb16dba0000d30b4c5f370a",
+    "output/r3/brep/assembly_REF_gripper_servo.brep": "4eb65bc8748333f6d8eea76402d120cd19d3fd1230da8e19e3f1cd621eda8645",
+    "output/r3/brep/assembly_REF_jaw_locknut_left_gear.brep": "e6129ad9a3f21dd1714f70fb1f524b210734156eb7e6f1523733c3faa48b94b0",
+    "output/r3/brep/assembly_REF_jaw_locknut_left_link.brep": "144b2bfe77a544afb4c1eaa705ff0d81be83aef7ccf5fd75f5da0057b816e352",
+    "output/r3/brep/assembly_REF_jaw_locknut_right_gear.brep": "25ca041a6ec9c82a199c283c76d354eed4e2ad487de15a04955fa31623ed4986",
+    "output/r3/brep/assembly_REF_jaw_locknut_right_link.brep": "288cabba4b0888536fad742256c2dcfd214d240be700f5c3419508a1f4957831",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_left_gear.brep": "bda06e2f5e8374bed58f1bb1ee0da2f508e1b1437365d0b27bffcd1c5ff14be2",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_left_link.brep": "b2fca4c6c1bfb764adda0aebcbbf97f3fc9e997d3cb528c70b1fd20ac4b35aae",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_right_gear.brep": "678600ab9a02251a0106176294ad2b789cc3a334971c2bcfc73b377184aaeb78",
+    "output/r3/brep/assembly_REF_jaw_lower_washer_right_link.brep": "d5a6d082557339ecd4b8a6cd8137d1539960d1c4d123d7fb4f3e3e448bf58112",
+    "output/r3/brep/assembly_REF_jaw_screw_left_gear.brep": "d99465428d0e2652d6a423d1cb8acf9ed2c4d726247f6eea0f146475512aee28",
+    "output/r3/brep/assembly_REF_jaw_screw_left_link.brep": "b6088d950e194f17e951cafa8bab16e0354efbe0f1e1dfcee4d211893348e62a",
+    "output/r3/brep/assembly_REF_jaw_screw_right_gear.brep": "73a060af60419bf473438a1928dced8e6af8a65a28cfe0d875f23de71d809449",
+    "output/r3/brep/assembly_REF_jaw_screw_right_link.brep": "7d16a87373556057a565e2cfe5ea3a1eb709c2b1e828f8f3dbd6885115c977c2",
+    "output/r3/brep/assembly_REF_jaw_spacer_left_gear.brep": "fc6be9c34e4c7a1749c371ea778a5eeeb8300a287f89199782298282c34f4f89",
+    "output/r3/brep/assembly_REF_jaw_spacer_left_link.brep": "1a444aaaedf3cc0986922e54bb85fc31f93f95dfe0bef97eedadf61bd7402d06",
+    "output/r3/brep/assembly_REF_jaw_spacer_right_gear.brep": "f8224df3fd92b9a511bc8c855b64ff1008db6811c6005a0031029e396dcfac23",
+    "output/r3/brep/assembly_REF_jaw_spacer_right_link.brep": "4704134f3bcfcde02c1b6d85a3f8f5a4b34c33bc112b9db0931d7d5560390fb9",
+    "output/r3/brep/assembly_REF_jaw_top_washer_left_gear.brep": "14318f870022727bf41fd0d7767fb1eef0995e6ebc2cc8c18c8dd1bdc06ac46d",
+    "output/r3/brep/assembly_REF_jaw_top_washer_left_link.brep": "8fdec521007931fb9dd10a73baad24a4e5586b6d2bd7c9bcb6e6e4c59dcbe0fb",
+    "output/r3/brep/assembly_REF_jaw_top_washer_right_gear.brep": "1ad16e752308de8ed7b4f085e48fba92172ce54569e9effba811d220b0074c95",
+    "output/r3/brep/assembly_REF_jaw_top_washer_right_link.brep": "eccc94f108cceeff55fb24fed94d5ff4bb01b2fbcf61b04bcc3ce73fe1cd5c20",
+    "output/r3/brep/assembly_REF_servo_ear_nut_1.brep": "86a26cff15435525b77e33ff91f31a9300ce2f04f35618d3af93a74721d50525",
+    "output/r3/brep/assembly_REF_servo_ear_nut_2.brep": "7ef7b71b3a1d587293f54834646f11ed795a6c540ff39029e15eda20fc6a1d0d",
+    "output/r3/brep/assembly_REF_servo_ear_nut_3.brep": "55c21765674a3b522a46e72121f75a4d679707784c9e96e8437ccc898e8a1582",
+    "output/r3/brep/assembly_REF_servo_ear_nut_4.brep": "19e4ddda2fc4d861e2dee0057c962a081f007464f782f5eb0cfefd71f56c2afc",
+    "output/r3/brep/assembly_REF_servo_ear_screw_1.brep": "2e716f27851bd251e9ddd061fef755421fe3edb150357798bc9f480104d39bab",
+    "output/r3/brep/assembly_REF_servo_ear_screw_2.brep": "e9b1465cf94bfc5c91727ac83d413f32b54724871e2499133f245bbcf3448eb0",
+    "output/r3/brep/assembly_REF_servo_ear_screw_3.brep": "4cfbd12385502c4879b9675a44ac29e4c2c62a4b95e182912717c462648c0a26",
+    "output/r3/brep/assembly_REF_servo_ear_screw_4.brep": "7dd5ae174b99cd11c54db501aaef9eb42d49fa2ba5ddcd546f608455dd914124",
+    "output/r3/brep/assembly_REF_servo_ear_washer_1.brep": "6c07bfbf0f7481b1f36b26728da1829ea3b6354dddb8d89e37fff472bea04668",
+    "output/r3/brep/assembly_REF_servo_ear_washer_2.brep": "1f5d89e7b42d1850df06a843e41f50318510b137914fb54b026918c403cbea6e",
+    "output/r3/brep/assembly_REF_servo_ear_washer_3.brep": "2384fb05114b9f2139714fce8674269521d7074635447e5d91000d641f59ad62",
+    "output/r3/brep/assembly_REF_servo_ear_washer_4.brep": "6f4bbd81dc954acfb6bc8d7d185e061f8c4f19b9545953153ea4e963f89ac768",
+    "output/r3/brep/assembly_REF_yaw_metal_horn.brep": "fac4e18172cad830b952d71a4cc4d85a5d8610fbecc06c5b2094b4349ae819a6",
+    "output/r3/brep/assembly_REF_yaw_servo.brep": "1b68c544e070df6f10c32dfc47bf582cd863031f78014f32776db8d36980108c",
+    "output/r3/brep/assembly_base.brep": "5b68f21e93d2b3d9f136704b43278d857966cddcd9db36c8535b346c99803629",
+    "output/r3/brep/assembly_base_wall.brep": "97da209fc6c9267ad78183121ba8c93fba38d65f63ed0209af6bd4bb44094e7b",
+    "output/r3/brep/assembly_bridge.brep": "e9fb49d0e93b6f5cdcb8e56b08b988be71503b2bbd5366c2dc4ec371b139f4c0",
+    "output/r3/brep/assembly_claw_left.brep": "6c5820fccd1614d56179231bf2884a471a4bfa8f5f9a8473062eb4667d590ee5",
+    "output/r3/brep/assembly_claw_right.brep": "635b15fed404f3577908a598ae5b621d51b1a005c8b0480b7d1a3e1a493c87c4",
+    "output/r3/brep/assembly_drive_gear.brep": "ad25b91b582d14c77d8c5147e783a68b3a37dd6f394d33d0100147478fe295ca",
+    "output/r3/brep/assembly_idler_left.brep": "84b13a5dd1af15b81d80c62fcae26d4fbc49cc02ae022c78c03e84159ea1d44a",
+    "output/r3/brep/assembly_idler_right.brep": "37de5bee3994e18ca165ec2859c073c7897aaaa40921a940a47e581bb4dd0eff",
+    "output/r3/brep/assembly_link_left.brep": "bc17a3dae0c7337fb8f844db738e434d19536d72795e92f76f1b8959ce6149cf",
+    "output/r3/brep/assembly_link_right.brep": "c78f256d4e2776f5198da5c0d94dbcca0f096e9193b96b5fe87e0e3aa546daf8",
+    "output/r3/brep/assembly_palm.brep": "00b79d0fda1c89acd53d3d07544751901abc0f467c2e67d8cc74bb56f6b6a1cf",
+    "output/r3/brep/assembly_palm_side_cover.brep": "6cb1e863df47fef42fb3fb5438d2bde621fac3be1c35c01787293d41e80301cf",
+    "output/r3/brep/assembly_right_gear.brep": "169b30a74a5dac5ca3aa50a9ee5193c3e6642b6ce1e1c4a59e4d8f613e87a2a7",
+    "output/r3/brep/assembly_waist.brep": "a6d0f06cbec3d1e8fbad7da1d1fe0c61ba7e17cad0acd60b4f1af11d9bd7cecd",
+    "output/r3/brep/assembly_yaw_coupler.brep": "78e9ab8adfefe3ec23c7376761889251e8093c2df929e5883359b19d0b1434a1",
+    "output/r3/step/M01_palm_IPX896HV.step": "2ea01084a60e7c852b99ab63fe122f7aaf6525ad4f9123e0c0a6c8b20443bf36",
+    "output/r3/step/M02_drive_gear_horn_adapter.step": "49b72e680d7963be4d25184134c1ffcee633c48d0aa5ffa3e0092b2c667bf51f",
+    "output/r3/step/M03_base_IPX896HV.step": "1627b28feca4c971daa9712086820629a1bc5240e136e94fa553698d62f6e765",
+    "output/r3/step/M04_original_waist_horn_interface.step": "3a7256173b0b5d02c1e0fbc0d76641f7bacae18e395fef8a32e3218a97266660",
+    "output/r3/step/M05_right_gear_involute.step": "77679b3a511bc51f2bdb7379e68145e3c6b0635722c1fb79faa1773125911583",
+    "output/r3/step/M06_small_gear_involute_PRINT_2.step": "a0773c0e843d481c3b6f764c6fdf8a8741ed306f4e4de2cfe4d7e4c07e954e18",
+    "output/r3/step/M07_left_jaw_clearance.step": "c8bc49745603c2b61af616d579c56df2e443ced26550e00bbb3a8216a0eebecc",
+    "output/r3/step/M08_right_jaw_clearance.step": "05e4779bcbaa702132fbab97398a76099b1b34925d3bf94fe1a801cad23e8f09",
+    "output/r3/step/N01_yaw_horn_coupler.step": "c9bc92bfc906e49d4a8bb9211e429ab19b95a561a899024862a71bc071f6703b",
+    "output/r3/step/N02_gripper_to_waist_bridge.step": "3efa82464373fabde126575eff7cb7c2fedc496cd9f16210223522e69cfffb70",
+    "output/r3/step/N03_palm_side_cover.step": "a73c00c2bb13fc24ddddd1692d9663f78f08b72f6b365c293a30dceab946547c",
+    "output/r3/stl/M01_palm_IPX896HV.stl": "ed0c9e07f6024bf039590d3e879d9f3aa191b8421abf9ddabf3da5fd9c6af6d8",
+    "output/r3/stl/M02_drive_gear_horn_adapter.stl": "8f90e0dd13c46a8e584264fd227fada3d72cb94c5cfd4bb9db6d52733919501b",
+    "output/r3/stl/M03_base_IPX896HV.stl": "20b345cc039e045bc24a652404af01e113d76b97df4f51e9dd957313fe565b26",
+    "output/r3/stl/M04_original_waist_horn_interface.stl": "cbf39101f510bdc58c6e926ab07a828f425bfa65487393e9060088613023d9d0",
+    "output/r3/stl/M05_right_gear_involute.stl": "cc015d7ea1647ed571160d05ca4eca1f803c55a028894aedf84fc24a73dd8dee",
+    "output/r3/stl/M06_small_gear_involute_PRINT_2.stl": "e59911792b6998e8794c378e4adecb3ac7f3ad3dcea657a9b8fec0038984c05b",
+    "output/r3/stl/M07_left_jaw_clearance.stl": "2d534aea94e3759310a5718af09e87cab0f859339e2eb335a31d26f6bbaae6be",
+    "output/r3/stl/M08_right_jaw_clearance.stl": "e19e5e18a7d72eb8fe67a3583a7613b803b08b1e429ecf60a0a5115bc88b8c4d",
+    "output/r3/stl/N01_yaw_horn_coupler.stl": "5d16e4121cc62fefdf0a65f3061fe9c4b2d4e6f12115d4416317eb42b39c6a87",
+    "output/r3/stl/N02_gripper_to_waist_bridge.stl": "42000b939f03695b9fd16ac26c2621fcc543cdee06fb7b9eac70fd0be0aa95d8",
+    "output/r3/stl/N03_palm_side_cover.stl": "cc20da3361b43e9057a751313c73fb8796d79c15c06bb46bd6eb9ff93e569ee0",
+    "output/r3/stl/U03_linkage_PRINT_2.stl": "d98dba6e787edfac98f1489eaa072353f576b820d20bcd1f592aa618c2bb2249",
+    "output/r3/stl/U06_base_wall.stl": "a0c48740bdfe9fdd4a247cc32e56c87386208e4e1c18643fd4419a540edf3219"
+  }
+}

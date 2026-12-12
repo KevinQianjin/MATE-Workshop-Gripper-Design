@@ -2,6 +2,24 @@
 
 [Project home](README.md) · [Documentation index](docs/README.md)
 
+## R4 assembly clearance and cable access — unreleased
+
+- Open all four palm-to-bridge fastener paths and move the screw seats above the idlers.
+- Relieve the palm for vertical gear insertion and capture three M3 locking nuts below the pivots. Use M3 × 16 screws to clear the drive flange.
+- Clear the servo entry, remove the obstructing bridge collars and replace the pinned U06 wall with M09, two bolts and two open cable exits.
+- Retain nine R3 print files unchanged. Reprint M01, N02, M03 and M09 for an R3 upgrade.
+- Add a complete hardware list, illustrated assembly guide, STEP assembly with reference hardware and checks of installation, opening and yaw.
+- Keep the R3 inspection as historical evidence. Use the R4 hardware list and assembly order for the final design.
+
+## R3 assembly and closing repair — baseline
+
+- Replace the closed opening-servo carrier with a registered, bolted side cover.
+- Add captive motor-ear nuts and an accessible screw approach from the motor side.
+- Replace both jaw tips with integral inward gripping faces and add a backup closing stop, preserving the pivot positions and link lengths.
+- Correct the M05/M06 M3 through-bores while retaining their working gear rims.
+- Add complete R3 CAD/STL delivery, reference fasteners, installation and contact checks, illustrated instructions and reproducible packaging.
+- Keep R2 output files as the traceable baseline; R3 files are in `output/r3/`.
+
 ## Arduino Uno R4 WiFi controller — 2026-11-20
 
 - Add D9 horizontal yaw and D10 gripper control using approximately 333 Hz hardware PWM.

@@ -1,0 +1,136 @@
+{
+  "revision": "R3-assembly-and-closing-fixes",
+  "baseline_commit": "317ee25394c4d8ddb97921828a953f3fc88e0f14",
+  "baseline_inputs_sha256": {
+    "parameters.json": "77aa517b06abc31bc109a0c9297f1ddc5bacba153befc12ebd0a74e41d4a1fe6",
+    "output/validation/gear_engagement.json": "edde44f21c538801fd77f410432b4297a76dde1a53756f226467fcff386c8393",
+    "output/validation/datums.json": "cd9e7f26f7d6d8213e8149d2fa25ad2c2dd3bb95244c2bd0d0d3f8a778d25ae0",
+    "output/brep/M01_palm_IPX896HV.brep": "4ae83432caf0caf6b918a46dd971495c24a62ef9c8755e2a24f165ee86dfc135",
+    "output/brep/M02_drive_gear_horn_adapter.brep": "2eb73f4e40c87e82e326a7f4ddec9808ebe5e5943cfe405b18d51343b40f8471",
+    "output/brep/M03_base_IPX896HV.brep": "ff4b54b873323f4e576b5a023023d60f2efdbc7dca86fccb41d528cd9d0b4742",
+    "output/brep/M04_original_waist_horn_interface.brep": "679f0c233792ce0ae3c839280cb83eb70c1d77232bfed29950eff6c5b481cb1b",
+    "output/brep/M05_right_gear_involute.brep": "f46d7a8173d1ff5e9aa70f7f288315ff723eaf5351832f4c4dcf95c0e30c257f",
+    "output/brep/M06_small_gear_involute_PRINT_2.brep": "6f4d9059cc9a1a14623151cfee755c53d348b81cebf4e967e0ee57699b38e490",
+    "output/brep/N01_yaw_horn_coupler.brep": "120993b73bcc1c2ae8b5ae032a8a2e79242686ea4c293c08ccb4ffefcb38e7a7",
+    "output/brep/N02_gripper_to_waist_bridge.brep": "38d73fee0193e2689e408c08bc8fd5a58d81ad592767b2df10e2c55f00cc58f6",
+    "output/brep/assembly_REF_gripper_metal_horn.brep": "55991ae153a75d6fdfd0db522bcaf00c427f7cf30a15ff3a24984166325b3835",
+    "output/brep/assembly_REF_gripper_servo.brep": "c80419e9ae8724ab289f239d4150f1887ea1bcdfc233cb3373fe2c226f1463ae",
+    "output/brep/assembly_REF_yaw_metal_horn.brep": "8635fd27976d708be0c811ef6418463fa0aa5cda3a4127ddbd7708e2d7fe446d",
+    "output/brep/assembly_REF_yaw_servo.brep": "be3d5fee467f71c7e6a97c739d3630339e070d8092e7c3a11503c2e0311687ab",
+    "output/brep/assembly_base.brep": "ff4b54b873323f4e576b5a023023d60f2efdbc7dca86fccb41d528cd9d0b4742",
+    "output/brep/assembly_base_wall.brep": "95fa9daf9f4d8331b4bfe716a22edf12e86b5164b9ec695fb366f3ac4597953d",
+    "output/brep/assembly_bridge.brep": "38d73fee0193e2689e408c08bc8fd5a58d81ad592767b2df10e2c55f00cc58f6",
+    "output/brep/assembly_claw_left.brep": "f7b669cda463fb25686c56004ae2d8f88a2813863389e9312feb461678661a9a",
+    "output/brep/assembly_claw_right.brep": "cdfa0f5672a239fa8df4425ef2ea7c690cd6dd768338a28aa09f38e940941ab8",
+    "output/brep/assembly_drive_gear.brep": "82ceee79b04842b7cb9a5d49c6d204828a0a665c0162e148e4cc49ad2cda3673",
+    "output/brep/assembly_idler_left.brep": "04f142b1dc074a53377efb99d56014806a27dab18614d1e8004ff075023bc6a6",
+    "output/brep/assembly_idler_right.brep": "8b9f37610ec8be3f21937ced1b03a7afb9b08cbfbddf4d7c1bc43dddab33fc13",
+    "output/brep/assembly_link_left.brep": "7bd8d904485eff0a55eee6fef0b3d60af5140e52b905af6cf96a1a777f5295d5",
+    "output/brep/assembly_link_right.brep": "473cae1d5e058c807cb66f8fa17885263d983e6ef7f09d3d17ba98582aafb817",
+    "output/brep/assembly_palm.brep": "834591221e062d9849dda692bed09244ebcf30fb892d8a71dd2885f0fb241d73",
+    "output/brep/assembly_right_gear.brep": "f384302213df9e13e7d03d05b868b8003d44232c3d99010fe78912a8e0f873df",
+    "output/brep/assembly_waist.brep": "679f0c233792ce0ae3c839280cb83eb70c1d77232bfed29950eff6c5b481cb1b",
+    "output/brep/assembly_yaw_coupler.brep": "120993b73bcc1c2ae8b5ae032a8a2e79242686ea4c293c08ccb4ffefcb38e7a7"
+  },
+  "main_part_types": 13,
+  "printed_pieces": 15,
+  "assembly_solids": 57,
+  "reference_solids": 42,
+  "inventory": {
+    "M01_palm_IPX896HV": {
+      "quantity": 1,
+      "treatment": "R3 modified/new",
+      "volume_mm3": 27747.93387019441
+    },
+    "N03_palm_side_cover": {
+      "quantity": 1,
+      "treatment": "R3 modified/new",
+      "volume_mm3": 9447.787088994297
+    },
+    "M07_left_jaw_clearance": {
+      "quantity": 1,
+      "treatment": "R3 modified/new",
+      "volume_mm3": 2580.943088452333
+    },
+    "M08_right_jaw_clearance": {
+      "quantity": 1,
+      "treatment": "R3 modified/new",
+      "volume_mm3": 2580.7539761081907
+    },
+    "M05_right_gear_involute": {
+      "quantity": 1,
+      "treatment": "R3 modified/new",
+      "volume_mm3": 903.5585254251978
+    },
+    "M06_small_gear_involute_PRINT_2": {
+      "quantity": 2,
+      "treatment": "R3 modified/new",
+      "volume_mm3": 534.1408870715229
+    },
+    "M02_drive_gear_horn_adapter": {
+      "quantity": 1,
+      "treatment": "Unchanged R2 file",
+      "stl_sha256": "8f90e0dd13c46a8e584264fd227fada3d72cb94c5cfd4bb9db6d52733919501b"
+    },
+    "M03_base_IPX896HV": {
+      "quantity": 1,
+      "treatment": "Unchanged R2 file",
+      "stl_sha256": "20b345cc039e045bc24a652404af01e113d76b97df4f51e9dd957313fe565b26"
+    },
+    "M04_original_waist_horn_interface": {
+      "quantity": 1,
+      "treatment": "Unchanged R2 file",
+      "stl_sha256": "cbf39101f510bdc58c6e926ab07a828f425bfa65487393e9060088613023d9d0"
+    },
+    "N01_yaw_horn_coupler": {
+      "quantity": 1,
+      "treatment": "Unchanged R2 file",
+      "stl_sha256": "5d16e4121cc62fefdf0a65f3061fe9c4b2d4e6f12115d4416317eb42b39c6a87"
+    },
+    "N02_gripper_to_waist_bridge": {
+      "quantity": 1,
+      "treatment": "Unchanged R2 file",
+      "stl_sha256": "42000b939f03695b9fd16ac26c2621fcc543cdee06fb7b9eac70fd0be0aa95d8"
+    },
+    "U03_linkage_PRINT_2": {
+      "quantity": 2,
+      "treatment": "Unchanged R2 file",
+      "stl_sha256": "d98dba6e787edfac98f1489eaa072353f576b820d20bcd1f592aa618c2bb2249"
+    },
+    "U06_base_wall": {
+      "quantity": 1,
+      "treatment": "Unchanged R2 file",
+      "stl_sha256": "a0c48740bdfe9fdd4a247cc32e56c87386208e4e1c18643fd4419a540edf3219"
+    }
+  },
+  "support": {
+    "joints": [
+      {
+        "y": 10.527,
+        "z": -25.881684609158796,
+        "head_bearing_x": -33.59612494918588,
+        "nut_center_x": -10.096124949185874
+      },
+      {
+        "y": 10.527,
+        "z": 5.618315390841202,
+        "head_bearing_x": -33.59612494918588,
+        "nut_center_x": -10.096124949185874
+      }
+    ],
+    "stop_contact_x": -15.071763210812815,
+    "stop_z_range": [
+      -33.0,
+      -29.0
+    ]
+  },
+  "jaws": {
+    "reference_angle": 2.0,
+    "gripping_plane_x": -6.469333092063529,
+    "face_z_range": [
+      -106.0,
+      -91.0
+    ]
+  },
+  "display_opening_deg": 4.0
+}

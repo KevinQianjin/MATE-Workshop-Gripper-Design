@@ -1,5 +1,7 @@
 # R2 models and print list
 
+**R2 baseline files. Use [R4 models and print list](r4/README.md) for the corrected mechanism.**
+
 [Project home](../README.md) · [Assembly instructions](../docs/assembly.md) · [Hardware BOM](../BOM.csv)
 
 Inspect the [complete assembly STEP](IPX896HV_2DOF_assembly.step), then print the fit-check parts. The main assembly uses **12 part types and 14 printed pieces**. The STEP also contains four `REF_` servo/metal-horn envelopes; these are purchased-part references, not printable parts.
